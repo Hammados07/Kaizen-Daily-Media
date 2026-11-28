@@ -1,15 +1,7 @@
 {
- "checked": "2026-11-28T12:30:24.369Z",
+ "checked": "2026-11-28T17:51:04.662Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
- "lastRun": [
-  {
-   "f": "2026-11-28-two-clues.json",
-   "id": "Qt1fzULeLa8",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-11-28-two-clues.json: playlist models"
- ]
+ "lastRun": [],
+ "followups": []
 }
