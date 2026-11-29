@@ -1,7 +1,21 @@
 {
- "checked": "2026-11-28T17:51:04.662Z",
+ "checked": "2026-11-29T12:44:32.466Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
- "lastRun": [],
- "followups": []
+ "lastRun": [
+  {
+   "f": "2026-11-29-apod.json",
+   "id": "_0KuZkXdP3k",
+   "privacy": "public"
+  },
+  {
+   "f": "2026-11-29-solar-storm.json",
+   "id": "VsN-y4yhCD0",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-11-29-apod.json: playlist apod",
+  "2026-11-29-solar-storm.json: playlist cosmos"
+ ]
 }

@@ -3,6 +3,15 @@
  "file": "2026-11-29/solar-storm.mp4",
  "title": "A solar storm in 40 seconds",
  "description": "Follow one burst from the Sun to the aurora. One number, Kp, says how hard Earth's magnetic field shakes.\nFull lesson: https://cosmos.rimilab.com/#/universe/aurora\nSources: Rimi Lab Cosmos, space weather and the aurora lesson. NOAA Space Weather Scales.",
- "tags": ["aurora","space weather","solar storm","astronomy"],
- "short": true
+ "tags": [
+  "aurora",
+  "space weather",
+  "solar storm",
+  "astronomy"
+ ],
+ "short": true,
+ "videoId": "VsN-y4yhCD0",
+ "privacyStatus": "public",
+ "uploadedAt": "2026-11-29T12:44:31.472Z",
+ "playlistDone": "cosmos"
 }
