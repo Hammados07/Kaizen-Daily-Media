@@ -1,0 +1,471 @@
+1
+00:00:01,200 --> 00:00:05,296
+Two lemonade stalls stand side
+by side in the same market.
+
+2
+00:00:05,616 --> 00:00:06,747
+Same street.
+
+3
+00:00:07,067 --> 00:00:08,261
+Same crowd.
+
+4
+00:00:08,581 --> 00:00:10,992
+Same price, 20 rupees a cup.
+
+5
+00:00:11,312 --> 00:00:15,493
+Both owners expect to sell
+about 100 cups tomorrow.
+
+6
+00:00:15,813 --> 00:00:18,992
+One of them should make 121 cups.
+
+7
+00:00:19,312 --> 00:00:21,104
+The other should make 83.
+
+8
+00:00:22,324 --> 00:00:23,625
+Same forecast.
+
+9
+00:00:23,945 --> 00:00:25,695
+Two very different answers.
+
+10
+00:00:26,015 --> 00:00:30,196
+And making exactly 100 would
+be wrong for both of them.
+
+11
+00:00:30,516 --> 00:00:31,263
+Why?
+
+12
+00:00:32,483 --> 00:00:34,445
+Stay to the end, and you will know.
+
+13
+00:00:34,765 --> 00:00:37,453
+The answer is not in the forecast at all.
+
+14
+00:00:38,673 --> 00:00:40,657
+Start with one stall, yours.
+
+15
+00:00:40,977 --> 00:00:44,433
+On an average day you sell about 100 cups.
+
+16
+00:00:44,753 --> 00:00:49,617
+But most days land somewhere within
+25 cups of that, up or down.
+
+17
+00:00:49,937 --> 00:00:54,332
+And you squeeze the lemons in the
+morning, before you know which day it is.
+
+18
+00:00:55,552 --> 00:00:57,493
+Most people make the forecast.
+
+19
+00:00:57,813 --> 00:00:59,243
+100 cups.
+
+20
+00:00:59,563 --> 00:01:00,907
+It feels safe.
+
+21
+00:01:01,227 --> 00:01:04,448
+It is the middle, so the
+mistakes should even out.
+
+22
+00:01:05,668 --> 00:01:07,375
+Our lab can test that.
+
+23
+00:01:07,695 --> 00:01:11,321
+It plays out 3,000 make-believe
+days of this stall.
+
+24
+00:01:11,641 --> 00:01:13,775
+You sell a cup for 20 rupees.
+
+25
+00:01:14,095 --> 00:01:16,761
+Each cup costs you 8 rupees to make.
+
+26
+00:01:17,081 --> 00:01:21,199
+Lemonade does not keep, so a
+leftover cup is worth nothing.
+
+27
+00:01:22,419 --> 00:01:25,661
+So you make exactly
+100 cups every morning.
+
+28
+00:01:25,981 --> 00:01:28,093
+On how many days do you run out?
+
+29
+00:01:28,413 --> 00:01:29,629
+Pause and guess.
+
+30
+00:01:34,149 --> 00:01:36,155
+Here are the first 20 days.
+
+31
+00:01:36,475 --> 00:01:38,971
+Each bar is the cups people wanted.
+
+32
+00:01:39,291 --> 00:01:42,768
+The red tops are people who
+came for a cup and found none.
+
+33
+00:01:43,088 --> 00:01:45,883
+You run out on 11 of these 20 days.
+
+34
+00:01:46,203 --> 00:01:50,107
+Across all 3,000 days, it is 49 percent.
+
+35
+00:01:50,427 --> 00:01:51,685
+Half the time.
+
+36
+00:01:52,905 --> 00:01:55,444
+Here is why the middle is not safe.
+
+37
+00:01:55,764 --> 00:01:58,345
+The two mistakes do not cost the same.
+
+38
+00:01:58,665 --> 00:02:03,849
+Run short by one cup, and you lose the
+12 rupees of profit it would have made.
+
+39
+00:02:04,169 --> 00:02:08,585
+Make one cup too many, and you
+pour away the 8 rupees it cost.
+
+40
+00:02:09,805 --> 00:02:13,517
+So a busy day and a slow
+day are not mirror images.
+
+41
+00:02:13,837 --> 00:02:15,437
+The busy day hurts more.
+
+42
+00:02:16,657 --> 00:02:19,943
+On day 4, 152 people came.
+
+43
+00:02:20,263 --> 00:02:26,001
+You were 52 cups short, and 624
+rupees of profit walked away.
+
+44
+00:02:26,321 --> 00:02:29,244
+On day 7, only 77 came.
+
+45
+00:02:29,564 --> 00:02:34,833
+23 cups went down the drain,
+and that cost 184 rupees.
+
+46
+00:02:36,053 --> 00:02:38,592
+Running short hurts
+more than pouring away.
+
+47
+00:02:38,912 --> 00:02:42,368
+So should you make more
+than 100 cups, or fewer?
+
+48
+00:02:42,688 --> 00:02:43,904
+Pause and guess.
+
+49
+00:02:48,424 --> 00:02:50,301
+Here is the lab's answer.
+
+50
+00:02:50,621 --> 00:02:53,907
+Every point on this hill is
+a different morning plan.
+
+51
+00:02:54,227 --> 00:02:59,133
+Make 100 cups, and you
+average 998 rupees a day.
+
+52
+00:02:59,453 --> 00:03:03,912
+The top of the hill is at 106
+cups, more than the forecast.
+
+53
+00:03:05,132 --> 00:03:07,372
+That is only 6 rupees more a day.
+
+54
+00:03:07,692 --> 00:03:09,655
+Near the top, the hill is flat.
+
+55
+00:03:09,975 --> 00:03:14,391
+The lean matters most when the two
+mistakes cost very different amounts.
+
+56
+00:03:15,611 --> 00:03:17,147
+This puzzle has a name.
+
+57
+00:03:17,467 --> 00:03:20,240
+Economists call it the newsvendor problem.
+
+58
+00:03:20,560 --> 00:03:24,016
+A paper seller must buy the
+day's papers in the morning.
+
+59
+00:03:24,336 --> 00:03:28,069
+Only at night does he learn
+how many people wanted one.
+
+60
+00:03:29,289 --> 00:03:30,676
+Here is the rule.
+
+61
+00:03:30,996 --> 00:03:35,945
+Take the cost of running short, and
+divide it by both costs added together.
+
+62
+00:03:36,265 --> 00:03:39,423
+12 divided by 20 is 60 percent.
+
+63
+00:03:39,743 --> 00:03:43,433
+So make enough to cover
+demand on 6 days out of 10.
+
+64
+00:03:44,653 --> 00:03:46,040
+Think of a balance.
+
+65
+00:03:46,360 --> 00:03:49,069
+The heavier mistake pulls
+your number toward it.
+
+66
+00:03:49,389 --> 00:03:52,056
+Here, running out is
+heavier, so you lean up.
+
+67
+00:03:53,276 --> 00:03:56,775
+Demand is 100, give or take 25.
+
+68
+00:03:57,095 --> 00:04:01,148
+Six days in ten need
+fewer than about 106 cups.
+
+69
+00:04:01,468 --> 00:04:03,687
+So 106 is the plan.
+
+70
+00:04:04,007 --> 00:04:06,887
+You still run out on 40 percent of days.
+
+71
+00:04:07,207 --> 00:04:08,657
+That is on purpose.
+
+72
+00:04:09,877 --> 00:04:11,755
+Now back to the two stalls.
+
+73
+00:04:12,075 --> 00:04:14,421
+Stall B uses costly fresh fruit.
+
+74
+00:04:14,741 --> 00:04:17,237
+Each cup costs 15 rupees to make.
+
+75
+00:04:17,557 --> 00:04:19,392
+Same price, same crowd.
+
+76
+00:04:19,712 --> 00:04:21,739
+More than 100, or fewer?
+
+77
+00:04:22,059 --> 00:04:23,275
+Pause and guess.
+
+78
+00:04:27,795 --> 00:04:28,691
+Fewer.
+
+79
+00:04:29,011 --> 00:04:32,275
+Running short now loses only 5 rupees.
+
+80
+00:04:32,595 --> 00:04:34,451
+A leftover loses 15.
+
+81
+00:04:34,771 --> 00:04:41,619
+5 divided by 20 is 25 percent, so
+the top of the hill moves to 83 cups.
+
+82
+00:04:41,939 --> 00:04:46,824
+At 100 cups, Stall B
+makes 298 rupees a day.
+
+83
+00:04:47,144 --> 00:04:50,173
+At 83, it makes 342.
+
+84
+00:04:50,493 --> 00:04:53,331
+That is 15 percent more, from making less.
+
+85
+00:04:54,551 --> 00:04:56,663
+Stall A is the other way round.
+
+86
+00:04:56,983 --> 00:04:59,223
+Its cups cost only 4 rupees.
+
+87
+00:04:59,543 --> 00:05:03,511
+Running short loses 16,
+and a leftover loses 4.
+
+88
+00:05:03,831 --> 00:05:08,865
+Cover 80 percent of days, and
+the top moves to 121 cups.
+
+89
+00:05:09,185 --> 00:05:13,281
+That is 58 rupees more
+every day than making 100.
+
+90
+00:05:14,501 --> 00:05:17,083
+You can try all of this in our free lab.
+
+91
+00:05:17,403 --> 00:05:20,347
+Start at 100 cups and read your profit.
+
+92
+00:05:20,667 --> 00:05:24,549
+Slide to 106, and the dot reaches the top.
+
+93
+00:05:24,869 --> 00:05:30,117
+Then raise the cost to 15 rupees, and
+watch the top slide left of the line.
+
+94
+00:05:31,337 --> 00:05:33,236
+One more thing the lab shows.
+
+95
+00:05:33,556 --> 00:05:37,695
+If demand never changed,
+100 would be exactly right.
+
+96
+00:05:38,015 --> 00:05:43,135
+Double the spread to 50, and
+the best plan grows to 113 cups.
+
+97
+00:05:43,455 --> 00:05:46,591
+The more you doubt the
+forecast, the further you lean.
+
+98
+00:05:47,811 --> 00:05:54,296
+So why should two stalls with the
+same forecast make 121 and 83 cups?
+
+99
+00:05:54,616 --> 00:05:57,368
+Because the forecast only
+tells you the middle.
+
+100
+00:05:57,688 --> 00:06:00,973
+The cost of each mistake
+tells you which way to lean.
+
+101
+00:06:02,193 --> 00:06:04,348
+Here is one thing to try today.
+
+102
+00:06:04,668 --> 00:06:08,209
+Pick something you prepare before
+you know how many will want it.
+
+103
+00:06:08,529 --> 00:06:11,665
+Food for guests, or
+stock for a weekend sale.
+
+104
+00:06:11,985 --> 00:06:15,591
+Ask which mistake costs
+more, too little or too much.
+
+105
+00:06:15,911 --> 00:06:18,172
+Then lean toward the cheaper mistake.
+
+106
+00:06:19,392 --> 00:06:23,339
+The lab is free, at mba.rimilab.com.
+
+107
+00:06:23,659 --> 00:06:26,240
+Next week, a puzzle from the Models lab.
+
