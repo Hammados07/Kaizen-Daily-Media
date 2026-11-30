@@ -1,7 +1,15 @@
 {
- "checked": "2026-11-29T20:59:53.931Z",
+ "checked": "2026-11-30T12:30:39.188Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [],
- "followups": []
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
+ "lastRun": [
+  {
+   "f": "2026-11-30-lemonade-stock.json",
+   "id": "d3cmea1KqXM",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-11-30-lemonade-stock.json: playlist mba"
+ ]
 }
