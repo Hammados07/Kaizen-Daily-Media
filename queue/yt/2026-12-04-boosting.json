@@ -1,0 +1,8 @@
+{
+ "when": "2026-12-04T18:00:00+05:30",
+ "file": "2026-12-04/boosting.mp4",
+ "title": "Fix it 50 times: gradient boosting",
+ "description": "Start with a flat guess. Each tiny helper learns only from the leftover misses, and fifty small fixes trace a smooth curve.\nFull lesson: https://models.rimilab.com/#/models/gradient-boosting\nSource: Rimi Lab Models, gradient boosting lesson.",
+ "tags": ["gradient boosting", "machine learning", "xgboost", "data science"],
+ "short": true
+}
