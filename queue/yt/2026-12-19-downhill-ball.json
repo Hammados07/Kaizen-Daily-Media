@@ -1,0 +1,14 @@
+{
+ "when": "2026-12-19T18:00:00+05:30",
+ "file": "2026-12-19/downhill-ball.mp4",
+ "title": "One step too big breaks a whole model",
+ "description": "A ball rolls down a bowl. Step size 1.00 reaches the bottom in one step, 1.90 in 30, and 2.05 throws it off the map. Then a narrow valley and two valleys.\nExplore it free: https://models.rimilab.com/#/models/gradient-descent\nSource: Rimi Lab Models gradient descent lab.",
+ "tags": [
+  "machine learning",
+  "gradient descent",
+  "learning rate",
+  "data science",
+  "models"
+ ],
+ "short": true
+}
