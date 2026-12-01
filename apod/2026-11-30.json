@@ -9,15 +9,15 @@
  "picture": null,
  "altChecked": 2,
  "alt": {
-  "query": "Pleiades star cluster",
-  "nasaId": "PIA14096",
-  "title": "Star Cluster Overshadowed by Infrared Objects",
+  "query": "Pleiades Seven Sisters",
+  "nasaId": "PIA09263",
+  "title": "The Seven Sisters Pose for Spitzer",
   "center": "JPL",
-  "created": "2011-05-23",
-  "description": "Star clusters such as the Pleiades are often considered some of the most beautiful objects in the sky. This image of the star cluster NGC 2259 is from NASA Wide-field Infrared Survey Explorer.",
-  "page": "https://images.nasa.gov/details/PIA14096",
-  "href": "https://images-assets.nasa.gov/image/PIA14096/PIA14096~large.jpg",
+  "created": "2007-04-16",
+  "description": "The Seven Sisters, also known as the Pleiades star cluster, seem to float on a bed of feathers in a new infrared image from NASA Spitzer Space Telescope. Clouds of dust sweep around the stars, swaddling them in a cushiony veil. ",
+  "page": "https://images.nasa.gov/details/PIA09263",
+  "href": "https://images-assets.nasa.gov/image/PIA09263/PIA09263~large.jpg",
   "picture": "apod/2026-11-30-alt.jpg",
-  "askedFor": "Pleiades star cluster"
+  "askedFor": "Pleiades Seven Sisters"
  }
 }
