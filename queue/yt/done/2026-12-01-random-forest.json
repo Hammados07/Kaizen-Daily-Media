@@ -3,6 +3,15 @@
  "file": "2026-12-01/random-forest.mp4",
  "title": "Why 50 weak trees beat one",
  "description": "Every tree is handicapped on purpose. Their disagreements cancel out, and the vote beats any single tree.\nFull lesson: https://models.rimilab.com/#/models/random-forest\nSource: Rimi Lab Models, random forest lesson.",
- "tags": ["random forest", "machine learning", "ensemble learning", "data science"],
- "short": true
+ "tags": [
+  "random forest",
+  "machine learning",
+  "ensemble learning",
+  "data science"
+ ],
+ "short": true,
+ "videoId": "RyWG5sZwAtY",
+ "privacyStatus": "public",
+ "uploadedAt": "2026-12-01T21:49:55.975Z",
+ "playlistDone": "models"
 }
