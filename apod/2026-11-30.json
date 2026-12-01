@@ -7,5 +7,17 @@
  "mediaType": "image",
  "page": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
  "picture": null,
- "altChecked": 2
+ "altChecked": 2,
+ "alt": {
+  "query": "Pleiades star cluster",
+  "nasaId": "PIA14096",
+  "title": "Star Cluster Overshadowed by Infrared Objects",
+  "center": "JPL",
+  "created": "2011-05-23",
+  "description": "Star clusters such as the Pleiades are often considered some of the most beautiful objects in the sky. This image of the star cluster NGC 2259 is from NASA Wide-field Infrared Survey Explorer.",
+  "page": "https://images.nasa.gov/details/PIA14096",
+  "href": "https://images-assets.nasa.gov/image/PIA14096/PIA14096~large.jpg",
+  "picture": "apod/2026-11-30-alt.jpg",
+  "askedFor": "Pleiades star cluster"
+ }
 }
