@@ -1,0 +1,14 @@
+{
+ "when": "2026-12-08T18:00:00+05:30",
+ "file": "2026-12-08/best-line.mp4",
+ "title": "The best line in 40 seconds",
+ "description": "Lay one ruler through the dots, turn every miss into a square, and see why one wild dot can swing the whole line.\nFull lesson: https://models.rimilab.com/#/models/linear-regression\nSource: Rimi Lab Models, the linear regression lesson and lab.",
+ "tags": [
+  "linear regression",
+  "machine learning",
+  "least squares",
+  "outliers",
+  "data science"
+ ],
+ "short": true
+}
