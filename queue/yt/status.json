@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-02T17:05:14.191Z",
+ "checked": "2026-12-03T18:56:02.830Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
  "lastRun": [
   {
-   "f": "2026-12-02-apod.json",
-   "id": "mJnzCjsWPpI",
+   "f": "2026-12-03-apod.json",
+   "id": "ZN93dZ_i7pg",
    "privacy": "public"
   },
   {
-   "f": "2026-12-02-star-barcode.json",
-   "id": "SMroB2tIWAE",
+   "f": "2026-12-03-order-size.json",
+   "id": "Va8oak7bDOQ",
    "privacy": "public"
   }
  ],
  "followups": [
-  "2026-12-02-apod.json: playlist apod",
-  "2026-12-02-star-barcode.json: playlist cosmos"
+  "2026-12-03-apod.json: playlist apod",
+  "2026-12-03-order-size.json: playlist mba"
  ]
 }
