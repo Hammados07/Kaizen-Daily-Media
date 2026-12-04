@@ -1,7 +1,15 @@
 {
- "checked": "2026-12-04T09:59:56.970Z",
+ "checked": "2026-12-04T12:30:36.046Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [],
- "followups": []
+ "lastRun": [
+  {
+   "f": "2026-12-04-boosting.json",
+   "id": "gWYg-yn0qXo",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-04-boosting.json: playlist models"
+ ]
 }
