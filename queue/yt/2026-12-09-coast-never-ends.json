@@ -1,0 +1,14 @@
+{
+ "when": "2026-12-09T18:00:00+05:30",
+ "file": "2026-12-09/coast-never-ends.mp4",
+ "title": "The coast that never ends",
+ "description": "Measure a coast with a smaller ruler and it gets longer. It never stops. See why Mandelbrot said a single length is usually meaningless.\nFull lesson: https://cosmos.rimilab.com/#/patterns/fractals\nSources: Mandelbrot, How Long Is the Coast of Britain? (Science, 1967); Rimi Lab Cosmos fractals lesson.",
+ "tags": [
+  "fractals",
+  "coastline paradox",
+  "Mandelbrot",
+  "mathematics",
+  "Koch snowflake"
+ ],
+ "short": true
+}
