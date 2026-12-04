@@ -1,0 +1,10 @@
+{
+ "when": "2026-12-04T08:30:00+05:30",
+ "type": "REELS",
+ "media": [
+  "https://raw.githubusercontent.com/Hammados07/Kaizen-Daily-Media/main/2026-12-04/boosting.mp4"
+ ],
+ "caption": "Fix it 50 times: gradient boosting in 40 seconds.\n\nStart with a flat guess. Add a tiny helper that fixes only what is still wrong.\n\nWhat happens when you trust each helper a little less?\n\nSave this for later.\n\nExplore it free: models.rimilab.com (link in bio)\n\nSource: Rimi Lab Models, the gradient boosting lesson.\n\n#gradientboosting #machinelearning #datascience #xgboost #rimilab",
+ "publishedId": "18145018834715521",
+ "publishedAt": "2026-12-04T05:54:47.304Z"
+}
