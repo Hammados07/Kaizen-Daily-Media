@@ -1,15 +1,7 @@
 {
- "checked": "2026-12-05T12:30:24.788Z",
+ "checked": "2026-12-05T19:25:17.097Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
- "lastRun": [
-  {
-   "f": "2026-12-05-lander.json",
-   "id": "1BWiielzL00",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-12-05-lander.json: playlist cosmos"
- ]
+ "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
+ "lastRun": [],
+ "followups": []
 }
