@@ -7,5 +7,17 @@
  "mediaType": "image",
  "page": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
  "picture": null,
- "altChecked": 2
+ "altChecked": 2,
+ "alt": {
+  "query": "Mercury north pole MESSENGER",
+  "nasaId": "PIA10193",
+  "title": "MESSENGER Looks to the North",
+  "center": "JPL",
+  "created": "2008-01-26",
+  "description": "As NASA MESSENGER spacecraft sped by Mercury on January 14, 2008, the Narrow Angle Camera NAC of the Mercury Dual Imaging System MDIS captured this shot looking toward Mercury north pole. ",
+  "page": "https://images.nasa.gov/details/PIA10193",
+  "href": "https://images-assets.nasa.gov/image/PIA10193/PIA10193~orig.jpg",
+  "picture": "apod/2026-12-04-alt.jpg",
+  "askedFor": "Mercury north pole MESSENGER"
+ }
 }
