@@ -1,0 +1,473 @@
+1
+00:00:01,200 --> 00:00:02,373
+A help desk.
+
+2
+00:00:02,693 --> 00:00:07,685
+On a normal day it takes thirty calls,
+and each one lasts about five minutes.
+
+3
+00:00:08,005 --> 00:00:11,056
+On Monday, one call ran past 18 minutes.
+
+4
+00:00:11,376 --> 00:00:13,211
+The checker flagged it at once.
+
+5
+00:00:13,531 --> 00:00:16,496
+By Friday, five calls had run that long.
+
+6
+00:00:16,816 --> 00:00:20,400
+The checker looked at every one
+of them and said: all normal.
+
+7
+00:00:21,620 --> 00:00:23,476
+One odd call gets caught.
+
+8
+00:00:23,796 --> 00:00:26,505
+Five odd calls, and not one is caught.
+
+9
+00:00:26,825 --> 00:00:27,977
+Same rule.
+
+10
+00:00:28,297 --> 00:00:29,364
+Same desk.
+
+11
+00:00:29,684 --> 00:00:31,263
+Nothing was switched off.
+
+12
+00:00:32,483 --> 00:00:35,939
+So how do five monsters
+hide, where one could not?
+
+13
+00:00:36,259 --> 00:00:37,581
+Stay to the end.
+
+14
+00:00:37,901 --> 00:00:41,869
+You will see why, and a simple
+fix that catches all five.
+
+15
+00:00:43,089 --> 00:00:45,479
+Here is the desk, from our Models lab.
+
+16
+00:00:45,799 --> 00:00:47,612
+Thirty ordinary calls.
+
+17
+00:00:47,932 --> 00:00:52,369
+The average is 308 seconds,
+a little over five minutes.
+
+18
+00:00:52,689 --> 00:00:58,343
+The typical distance from that average,
+the standard deviation, is 38 seconds.
+
+19
+00:00:58,663 --> 00:01:03,015
+The textbook rule says: flag any
+call more than three of those away.
+
+20
+00:01:04,235 --> 00:01:06,496
+Most people reach for this rule first.
+
+21
+00:01:06,816 --> 00:01:08,651
+It is in every textbook.
+
+22
+00:01:08,971 --> 00:01:10,784
+It is one line of code.
+
+23
+00:01:11,104 --> 00:01:13,109
+And on clean data, it works.
+
+24
+00:01:14,329 --> 00:01:19,919
+The fence runs from 195
+seconds to 421 seconds.
+
+25
+00:01:20,239 --> 00:01:22,457
+All 30 calls sit inside it.
+
+26
+00:01:22,777 --> 00:01:24,185
+Nothing is flagged.
+
+27
+00:01:25,405 --> 00:01:27,624
+Now one monster call arrives.
+
+28
+00:01:27,944 --> 00:01:31,080
+1,100 seconds, about 18 minutes.
+
+29
+00:01:31,400 --> 00:01:33,043
+Does the fence catch it?
+
+30
+00:01:33,363 --> 00:01:34,579
+Pause and guess.
+
+31
+00:01:39,099 --> 00:01:40,016
+It does.
+
+32
+00:01:40,336 --> 00:01:42,448
+The monster glows red: caught.
+
+33
+00:01:42,768 --> 00:01:44,475
+But now look at the fence.
+
+34
+00:01:45,695 --> 00:01:51,433
+Its far wall jumped from
+421 seconds to 774.
+
+35
+00:01:51,753 --> 00:01:57,748
+One call nearly quadrupled the
+spread, from 38 seconds to 147.
+
+36
+00:01:58,968 --> 00:02:00,483
+That jump is the clue.
+
+37
+00:02:00,803 --> 00:02:04,365
+The rule measures each call
+against the average and the spread.
+
+38
+00:02:04,685 --> 00:02:08,440
+But the monster is part of the
+average, and part of the spread.
+
+39
+00:02:08,760 --> 00:02:11,277
+It bends the very ruler that measures it.
+
+40
+00:02:12,497 --> 00:02:13,820
+So keep going.
+
+41
+00:02:14,140 --> 00:02:17,105
+Add a second monster, then
+a third, then a fourth.
+
+42
+00:02:17,425 --> 00:02:20,817
+Watch the far wall slide
+right as each one lands.
+
+43
+00:02:22,037 --> 00:02:23,232
+Two monsters.
+
+44
+00:02:23,552 --> 00:02:28,181
+Both are caught, but the wall
+now stands at 988 seconds.
+
+45
+00:02:28,501 --> 00:02:29,824
+Three monsters.
+
+46
+00:02:30,144 --> 00:02:31,701
+Only two are caught.
+
+47
+00:02:32,021 --> 00:02:34,773
+The first monster now
+hides inside the fence.
+
+48
+00:02:35,993 --> 00:02:37,359
+Four monsters.
+
+49
+00:02:37,679 --> 00:02:39,556
+Only one is caught, the biggest.
+
+50
+00:02:39,876 --> 00:02:46,020
+The wall now stands at 1,339
+seconds, more than 22 minutes.
+
+51
+00:02:47,240 --> 00:02:49,075
+Now add a fifth monster.
+
+52
+00:02:49,395 --> 00:02:52,040
+How many of the five does the rule catch?
+
+53
+00:02:52,360 --> 00:02:53,576
+Pause and guess.
+
+54
+00:02:58,096 --> 00:02:58,864
+None.
+
+55
+00:02:59,184 --> 00:03:00,720
+Zero out of five.
+
+56
+00:03:01,040 --> 00:03:05,456
+The wall now stands at 1,498 seconds.
+
+57
+00:03:06,676 --> 00:03:08,767
+Every monster is inside it.
+
+58
+00:03:09,087 --> 00:03:11,199
+The rule says the desk is normal.
+
+59
+00:03:11,519 --> 00:03:12,692
+This has a name.
+
+60
+00:03:13,012 --> 00:03:15,103
+Statisticians call it masking.
+
+61
+00:03:15,423 --> 00:03:19,753
+The extreme values stretch the
+fence, and then they hide behind it.
+
+62
+00:03:20,973 --> 00:03:23,149
+Look at what the five monsters did.
+
+63
+00:03:23,469 --> 00:03:28,568
+The average climbed from
+308 seconds to 447.
+
+64
+00:03:28,888 --> 00:03:34,157
+The spread grew from 38 seconds
+to 350, more than nine times.
+
+65
+00:03:34,477 --> 00:03:37,208
+But the middle call, the
+median, barely moved.
+
+66
+00:03:37,528 --> 00:03:41,048
+309 seconds, then 315.
+
+67
+00:03:42,268 --> 00:03:44,252
+So here is the real idea.
+
+68
+00:03:44,572 --> 00:03:46,919
+Build the fence from
+the middle of the data.
+
+69
+00:03:47,239 --> 00:03:49,969
+Line up the calls from
+shortest to longest.
+
+70
+00:03:50,289 --> 00:03:52,487
+The one in the middle is the median.
+
+71
+00:03:52,807 --> 00:03:55,687
+A monster at the far end cannot drag it.
+
+72
+00:03:56,007 --> 00:03:57,884
+It can only nudge it a little.
+
+73
+00:03:59,104 --> 00:04:01,515
+Now take the middle half of the calls.
+
+74
+00:04:01,835 --> 00:04:09,067
+With all five monsters in, it runs
+from 285 seconds to 337 and a half.
+
+75
+00:04:09,387 --> 00:04:12,267
+That box is 52 and a half seconds wide.
+
+76
+00:04:12,587 --> 00:04:15,829
+The fence sits one and a half
+box widths past each end.
+
+77
+00:04:17,049 --> 00:04:18,628
+This is the box rule.
+
+78
+00:04:18,948 --> 00:04:25,732
+The statistician John Tukey made it famous
+in his 1977 book on exploring data.
+
+79
+00:04:26,052 --> 00:04:30,127
+Its fence is built from the middle,
+so the monsters cannot reach it.
+
+80
+00:04:31,347 --> 00:04:33,117
+The same five monsters.
+
+81
+00:04:33,437 --> 00:04:34,653
+The box rule.
+
+82
+00:04:34,973 --> 00:04:36,680
+How many does it catch?
+
+83
+00:04:37,000 --> 00:04:38,216
+Pause and guess.
+
+84
+00:04:42,736 --> 00:04:43,909
+All five.
+
+85
+00:04:44,229 --> 00:04:48,752
+The fence runs from 206 seconds to 416.
+
+86
+00:04:49,072 --> 00:04:52,379
+The five monsters moved
+it by just a few seconds.
+
+87
+00:04:52,699 --> 00:04:55,472
+Each one lands outside and stays red.
+
+88
+00:04:56,692 --> 00:04:58,719
+Keep pressing, and it still holds.
+
+89
+00:04:59,039 --> 00:05:02,452
+With eight monsters, the
+box rule catches all eight.
+
+90
+00:05:02,772 --> 00:05:04,649
+The average rule catches none.
+
+91
+00:05:04,969 --> 00:05:07,167
+A second rule works the same way.
+
+92
+00:05:07,487 --> 00:05:11,412
+It uses the median, and the
+typical distance from the median.
+
+93
+00:05:11,732 --> 00:05:13,673
+It catches all five, too.
+
+94
+00:05:14,893 --> 00:05:17,859
+You can try this in our free Models lab.
+
+95
+00:05:18,179 --> 00:05:21,080
+Press Add a monster call
+once, and it is caught.
+
+96
+00:05:21,400 --> 00:05:25,219
+Press it four more times, and
+the first rule goes blind.
+
+97
+00:05:25,539 --> 00:05:29,400
+Switch to the box rule, and
+every monster lights up again.
+
+98
+00:05:30,620 --> 00:05:33,756
+So why was one monster
+caught, and five were not?
+
+99
+00:05:34,076 --> 00:05:37,340
+The rule built its fence from
+the average and the spread.
+
+100
+00:05:37,660 --> 00:05:40,689
+Every monster it let in
+pushed the fence further out.
+
+101
+00:05:41,009 --> 00:05:44,849
+A fence built from the middle
+stays where the ordinary calls are.
+
+102
+00:05:46,069 --> 00:05:48,224
+Here is one thing to try today.
+
+103
+00:05:48,544 --> 00:05:53,088
+Next time someone shows you an
+average, ask for the median beside it.
+
+104
+00:05:53,408 --> 00:05:57,589
+If the two are far apart, a
+few extreme values are pulling.
+
+105
+00:05:57,909 --> 00:06:01,707
+Find them, and ask why they happened
+before you delete anything.
+
+106
+00:06:02,027 --> 00:06:05,867
+Sometimes the monster is the
+most important row you have.
+
+107
+00:06:07,087 --> 00:06:11,055
+The lab is free, at models.rimilab.com.
+
+108
+00:06:11,375 --> 00:06:14,127
+Next week, a puzzle from the Cosmos lab.
+
