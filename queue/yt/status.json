@@ -1,15 +1,16 @@
 {
- "checked": "2026-12-06T12:30:41.694Z",
+ "checked": "2026-12-06T18:03:00.434Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
+ "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
  "lastRun": [
   {
-   "f": "2026-12-06-catch-mars.json",
-   "id": "_OJ4idPyHG0",
+   "f": "2026-12-06-ep08.json",
+   "id": "xwaPw9ZWhmQ",
    "privacy": "public"
   }
  ],
  "followups": [
-  "2026-12-06-catch-mars.json: playlist cosmos"
+  "2026-12-06-ep08.json: playlist explainers",
+  "2026-12-06-ep08.json: captions"
  ]
 }
