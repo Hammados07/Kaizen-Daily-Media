@@ -1,7 +1,15 @@
 {
- "checked": "2026-12-05T19:25:17.097Z",
+ "checked": "2026-12-06T12:30:41.694Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [],
- "followups": []
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
+ "lastRun": [
+  {
+   "f": "2026-12-06-catch-mars.json",
+   "id": "_OJ4idPyHG0",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-06-catch-mars.json: playlist cosmos"
+ ]
 }
