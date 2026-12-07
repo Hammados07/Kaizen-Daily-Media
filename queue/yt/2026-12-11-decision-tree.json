@@ -1,0 +1,14 @@
+{
+ "when": "2026-12-11T18:00:00+05:30",
+ "file": "2026-12-11/decision-tree.mp4",
+ "title": "A decision tree in 40 seconds",
+ "description": "Twenty questions, played by a machine. Watch what happens when a tree never stops asking.\nFull lesson: https://models.rimilab.com/lessons/decision-tree\nSource: Rimi Lab Models, the decision tree lesson and lab.",
+ "tags": [
+  "decision tree",
+  "machine learning",
+  "overfitting",
+  "data science",
+  "models"
+ ],
+ "short": true
+}
