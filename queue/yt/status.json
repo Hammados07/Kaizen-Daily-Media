@@ -1,15 +1,7 @@
 {
- "checked": "2026-12-07T12:30:34.939Z",
+ "checked": "2026-12-07T23:03:33.473Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [
-  {
-   "f": "2026-12-07-profit-not-cash.json",
-   "id": "VEVxcIi6KvA",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-12-07-profit-not-cash.json: playlist mba"
- ]
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
+ "lastRun": [],
+ "followups": []
 }
