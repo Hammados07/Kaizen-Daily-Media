@@ -1,0 +1,14 @@
+{
+ "when": "2026-12-15T18:00:00+05:30",
+ "file": "2026-12-15/widest-street.mp4",
+ "title": "The widest street in 40 seconds",
+ "description": "A support vector machine paints the widest street between two groups. Then it turns out only a few dots decide where it goes.\nFull lesson: https://models.rimilab.com/lessons/svm\nSource: Rimi Lab Models, the support vector machine lesson and lab.",
+ "tags": [
+  "support vector machine",
+  "svm",
+  "machine learning",
+  "data science",
+  "models"
+ ],
+ "short": true
+}
