@@ -7,5 +7,17 @@
  "mediaType": "image",
  "page": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
  "picture": null,
- "altChecked": 2
+ "altChecked": 2,
+ "alt": {
+  "query": "exoplanet illustration",
+  "nasaId": "PIA24580",
+  "title": "Exoplanet XO-3b Illustration",
+  "center": "JPL",
+  "created": "2022-01-13",
+  "description": "Planet XO-3b has an internal source of heat, possibly from tidal heating, which is caused by the squeezing of the planet's interior by the gravity of its parent star. This could be increased by the planet's slightly elliptical orbit (shown on the right), meaning it's more oval-shaped than circular.  https://photojournal.jpl.nasa.gov/catalog/PIA24580",
+  "page": "https://images.nasa.gov/details/PIA24580",
+  "href": "https://images-assets.nasa.gov/image/PIA24580/PIA24580~medium.jpg",
+  "picture": "apod/2026-12-09-alt.jpg",
+  "askedFor": "exoplanet illustration"
+ }
 }
