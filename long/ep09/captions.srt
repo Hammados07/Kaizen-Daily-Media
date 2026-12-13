@@ -1,0 +1,453 @@
+1
+00:00:01,200 --> 00:00:03,120
+It is the middle of December.
+
+2
+00:00:03,440 --> 00:00:05,979
+In the north, the nights
+are long and cold.
+
+3
+00:00:06,299 --> 00:00:12,251
+Yet in early January, the Earth will be closer
+to the Sun than on any other day of the year.
+
+4
+00:00:12,571 --> 00:00:16,261
+About five million kilometres
+closer than in July.
+
+5
+00:00:16,581 --> 00:00:17,989
+That is odd enough.
+
+6
+00:00:18,309 --> 00:00:20,891
+But something stranger
+hides in the calendar.
+
+7
+00:00:22,111 --> 00:00:26,441
+Count the days from the March
+equinox to the September equinox.
+
+8
+00:00:26,761 --> 00:00:29,471
+You get 186.4 days.
+
+9
+00:00:29,791 --> 00:00:32,564
+Now count on from September back to March.
+
+10
+00:00:32,884 --> 00:00:35,337
+Only 178.8.
+
+11
+00:00:36,557 --> 00:00:37,645
+Same Earth.
+
+12
+00:00:37,965 --> 00:00:39,011
+Same Sun.
+
+13
+00:00:39,331 --> 00:00:40,973
+Same trip around it.
+
+14
+00:00:41,293 --> 00:00:43,896
+So where did 7.6 days go?
+
+15
+00:00:44,216 --> 00:00:47,565
+Stay to the end, and you can
+check the answer yourself.
+
+16
+00:00:48,785 --> 00:00:51,281
+Most of us carry one picture of the year.
+
+17
+00:00:51,601 --> 00:00:53,756
+A circle, with the Sun in the middle.
+
+18
+00:00:54,076 --> 00:00:58,215
+The Earth goes round at a steady
+pace, like the hand of a clock.
+
+19
+00:00:59,435 --> 00:01:03,957
+If that picture were right, both halves
+of the year would take the same time.
+
+20
+00:01:04,277 --> 00:01:07,669
+Half of 365.26 days.
+
+21
+00:01:07,989 --> 00:01:10,592
+182.6 days each.
+
+22
+00:01:11,812 --> 00:01:14,201
+Here is a first test of that picture.
+
+23
+00:01:14,521 --> 00:01:17,316
+In which month is the
+Earth closest to the Sun?
+
+24
+00:01:17,636 --> 00:01:19,492
+January, or July?
+
+25
+00:01:19,812 --> 00:01:21,028
+Pause and guess.
+
+26
+00:01:25,548 --> 00:01:26,615
+January.
+
+27
+00:01:26,935 --> 00:01:33,975
+In early January the Earth is about
+147.1 million kilometres from the Sun.
+
+28
+00:01:34,295 --> 00:01:39,116
+In early July it is about 152.1 million.
+
+29
+00:01:39,436 --> 00:01:42,252
+So the north has its winter
+when we are closest.
+
+30
+00:01:43,472 --> 00:01:45,691
+Distance does not make the seasons.
+
+31
+00:01:46,011 --> 00:01:47,867
+The tilt of the Earth does that.
+
+32
+00:01:48,187 --> 00:01:49,957
+But the distance is a clue.
+
+33
+00:01:50,277 --> 00:01:52,560
+The path is not quite a circle.
+
+34
+00:01:53,780 --> 00:01:56,639
+Look at the four seasons,
+measured in days.
+
+35
+00:01:56,959 --> 00:02:02,697
+Winter, from the December solstice,
+is the shortest at 88.99 days.
+
+36
+00:02:03,017 --> 00:02:06,388
+Summer is the longest at 93.65.
+
+37
+00:02:06,708 --> 00:02:10,932
+The shortest season is the one where
+the Earth is closest to the Sun.
+
+38
+00:02:12,152 --> 00:02:14,563
+This puzzle is four hundred years old.
+
+39
+00:02:14,883 --> 00:02:20,067
+Johannes Kepler had the best sky records
+of his time, made by Tycho Brahe.
+
+40
+00:02:20,387 --> 00:02:23,075
+He tried circles for the orbit of Mars.
+
+41
+00:02:23,395 --> 00:02:26,979
+His best circle still missed
+the records by eight arcminutes.
+
+42
+00:02:27,299 --> 00:02:29,880
+That is about a quarter
+of the width of the Moon.
+
+43
+00:02:31,100 --> 00:02:33,169
+Kepler would not ignore the gap.
+
+44
+00:02:33,489 --> 00:02:36,412
+In 1609 he published two rules.
+
+45
+00:02:36,732 --> 00:02:41,105
+One: the path is a stretched circle,
+an ellipse, with the Sun off centre.
+
+46
+00:02:41,425 --> 00:02:46,652
+Two: the line from the Sun to the planet
+sweeps equal areas in equal times.
+
+47
+00:02:47,872 --> 00:02:49,707
+Think about that second rule.
+
+48
+00:02:50,027 --> 00:02:52,267
+Close to the Sun, the line is short.
+
+49
+00:02:52,587 --> 00:02:54,293
+Far away, it is long.
+
+50
+00:02:54,613 --> 00:02:57,131
+So where must the planet move fastest?
+
+51
+00:02:57,451 --> 00:02:58,667
+Pause and guess.
+
+52
+00:03:03,187 --> 00:03:04,509
+Close to the Sun.
+
+53
+00:03:04,829 --> 00:03:09,331
+Here is an orbit from our
+Cosmos lab, stretched to 0.20.
+
+54
+00:03:09,651 --> 00:03:13,128
+Each dot is one twelfth of
+an orbit after the last.
+
+55
+00:03:13,448 --> 00:03:16,029
+Every shaded wedge has the same area.
+
+56
+00:03:17,249 --> 00:03:20,215
+Near the Sun, the wedges
+are short and wide.
+
+57
+00:03:20,535 --> 00:03:23,799
+So the planet must cover
+more path in the same time.
+
+58
+00:03:24,119 --> 00:03:29,431
+Here, it moves 1.50 times faster at
+its closest point than at its farthest.
+
+59
+00:03:30,651 --> 00:03:31,397
+Why?
+
+60
+00:03:31,717 --> 00:03:36,795
+Falling towards the Sun, the planet
+speeds up, like a ball rolling downhill.
+
+61
+00:03:37,115 --> 00:03:38,864
+Climbing away, it slows.
+
+62
+00:03:39,184 --> 00:03:42,427
+Equal areas is that trade,
+drawn as a picture.
+
+63
+00:03:43,647 --> 00:03:47,892
+Now set the stretch to the Earth's, 0.017.
+
+64
+00:03:48,212 --> 00:03:49,812
+It looks like a circle.
+
+65
+00:03:50,132 --> 00:03:55,593
+But at its closest, the Earth moves 3.5
+percent faster than at its farthest.
+
+66
+00:03:55,913 --> 00:03:58,836
+Draw a line through the
+Sun, across the orbit.
+
+67
+00:03:59,156 --> 00:04:02,889
+The near half takes 178.7 days.
+
+68
+00:04:03,209 --> 00:04:06,708
+The far half takes 186.6 days.
+
+69
+00:04:07,928 --> 00:04:12,045
+That is 7.9 days apart,
+from Kepler's rules alone.
+
+70
+00:04:12,365 --> 00:04:14,541
+The calendar says 7.6.
+
+71
+00:04:14,861 --> 00:04:19,789
+The seasons are cut by a slightly different
+line, so the two numbers differ a little.
+
+72
+00:04:21,009 --> 00:04:22,076
+One more.
+
+73
+00:04:22,396 --> 00:04:25,639
+Stretch the orbit much more, to 0.60.
+
+74
+00:04:25,959 --> 00:04:27,665
+Keep its size the same.
+
+75
+00:04:27,985 --> 00:04:29,905
+Does one orbit take longer?
+
+76
+00:04:30,225 --> 00:04:31,441
+Pause and guess.
+
+77
+00:04:35,961 --> 00:04:36,708
+No.
+
+78
+00:04:37,028 --> 00:04:38,372
+Watch it stretch.
+
+79
+00:04:38,692 --> 00:04:42,831
+One orbit still takes 365.3 days.
+
+80
+00:04:43,151 --> 00:04:48,079
+The planet swings in to
+0.40 AU and out to 1.60.
+
+81
+00:04:48,399 --> 00:04:52,495
+It moves four times faster
+close in, then crawls far out.
+
+82
+00:04:53,715 --> 00:04:55,485
+That is how a comet lives.
+
+83
+00:04:55,805 --> 00:04:57,981
+It whips past the Sun in a few weeks.
+
+84
+00:04:58,301 --> 00:05:01,779
+Then it spends years crawling
+through the dark, far out.
+
+85
+00:05:02,999 --> 00:05:06,220
+You can try all of this
+in our free Cosmos lab.
+
+86
+00:05:06,540 --> 00:05:12,172
+Start at a stretch of 0.20, and watch
+the dots bunch up far from the Sun.
+
+87
+00:05:12,492 --> 00:05:16,652
+Push the stretch to 0.60,
+and the year stays the same.
+
+88
+00:05:16,972 --> 00:05:24,353
+Set the size to 5.20 AU, and one orbit
+takes 11.86 years, close to Jupiter's.
+
+89
+00:05:25,573 --> 00:05:27,387
+So where did the week go?
+
+90
+00:05:27,707 --> 00:05:30,373
+The Earth's path is a
+slightly stretched loop.
+
+91
+00:05:30,693 --> 00:05:35,003
+In the northern winter we are on the
+near side, and the Earth moves faster.
+
+92
+00:05:35,323 --> 00:05:37,563
+It crosses that half in fewer days.
+
+93
+00:05:37,883 --> 00:05:40,443
+Winter is short because we are close.
+
+94
+00:05:41,663 --> 00:05:44,564
+In the north, the short
+half of the year is winter.
+
+95
+00:05:44,884 --> 00:05:47,423
+In the south, it is the other way round.
+
+96
+00:05:47,743 --> 00:05:49,513
+There, the short half is summer.
+
+97
+00:05:50,733 --> 00:05:52,888
+Here is one thing to try today.
+
+98
+00:05:53,208 --> 00:05:54,595
+Open a calendar.
+
+99
+00:05:54,915 --> 00:06:00,909
+Count the days from the March equinox to the
+September equinox, then on to the next March.
+
+100
+00:06:01,229 --> 00:06:03,469
+You will find the missing week yourself.
+
+101
+00:06:03,789 --> 00:06:05,859
+And now you know where it went.
+
+102
+00:06:07,079 --> 00:06:11,111
+The lab is free, at cosmos.rimilab.com.
+
+103
+00:06:11,431 --> 00:06:14,183
+Next week, a puzzle from the MBA lab.
+
