@@ -1,7 +1,21 @@
 {
- "checked": "2026-12-13T00:43:21.845Z",
+ "checked": "2026-12-13T13:58:24.480Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [],
- "followups": []
+ "lastRun": [
+  {
+   "f": "2026-12-13-apod.json",
+   "id": "WCrvqiT3PbE",
+   "privacy": "public"
+  },
+  {
+   "f": "2026-12-13-snow-six.json",
+   "id": "TuHpvURQG8o",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-13-apod.json: playlist apod",
+  "2026-12-13-snow-six.json: playlist cosmos"
+ ]
 }

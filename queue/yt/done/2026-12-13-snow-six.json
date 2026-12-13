@@ -3,6 +3,16 @@
  "file": "2026-12-13/snow-six.mp4",
  "title": "Why a snowflake has six arms",
  "description": "Ice locks into hexagons. Six corners, six arms, one shared journey through the cloud.\nExplore it free: https://cosmos.rimilab.com/#/patterns/symmetry\nSources: snowcrystals.com (Kenneth Libbrecht, Caltech), Physics World, Smithsonian Institution Archives, Rimi Lab Cosmos symmetry lesson.",
- "tags": ["snowflake", "symmetry", "ice crystals", "physics", "science"],
- "short": true
+ "tags": [
+  "snowflake",
+  "symmetry",
+  "ice crystals",
+  "physics",
+  "science"
+ ],
+ "short": true,
+ "videoId": "TuHpvURQG8o",
+ "privacyStatus": "public",
+ "uploadedAt": "2026-12-13T13:58:23.437Z",
+ "playlistDone": "cosmos"
 }
