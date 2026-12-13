@@ -1,0 +1,8 @@
+{
+ "when": "2026-12-18T18:00:00+05:30",
+ "file": "2026-12-18/follow-one-dot.mp4",
+ "title": "Follow one dot across the line",
+ "description": "A straight line splits two groups. One dot crosses it, and the model says how sure it is. Then the groups wrap into a ring.\nFull lesson: https://rimilab.com/#/models/logistic-regression\nSources: Rimi Lab Models logistic regression lesson and lab.",
+ "tags": ["logistic regression", "machine learning", "classification", "data science", "probability"],
+ "short": true
+}
