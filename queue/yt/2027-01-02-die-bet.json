@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-02T18:00:00+05:30",
+ "file": "2027-01-02/die-bet.mp4",
+ "title": "A bet you lose 5 times in 6 can still win",
+ "description": "Roll a die. A six wins 10 sweets, anything else loses 1. You lose most rolls and still come out ahead.\nExplore it free: https://mba.rimilab.com/#/mba/expected-value\nSources: Rimi Lab MBA lesson Deciding under uncertainty, odds computed from the game's rule.",
+ "tags": [
+  "expected value",
+  "probability",
+  "decision making",
+  "mba",
+  "business"
+ ],
+ "short": true
+}
