@@ -1,16 +1,7 @@
 {
- "checked": "2026-12-13T14:32:04.336Z",
+ "checked": "2026-12-14T05:10:15.763Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [
-  {
-   "f": "2026-12-13-ep09.json",
-   "id": "BTVW23PN5bc",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-12-13-ep09.json: playlist explainers",
-  "2026-12-13-ep09.json: captions"
- ]
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
+ "lastRun": [],
+ "followups": []
 }
