@@ -1,0 +1,14 @@
+{
+ "when": "2026-12-20T18:00:00+05:30",
+ "file": "2026-12-20/golden-myth.mp4",
+ "title": "The golden ratio in 40 seconds",
+ "description": "Add the last two numbers and the ratio settles at 1.618. Then real nautilus shells measure 1.31.\nExplore it free: https://cosmos.rimilab.com/#/patterns/fibonacci\nSources: Science Friday (Christopher Bartlett), Plus Maths (Turing's Sunflowers), University of Maine (George Markowsky), Rimi Lab Cosmos Fibonacci lesson.",
+ "tags": [
+  "golden ratio",
+  "fibonacci",
+  "math",
+  "nautilus",
+  "science"
+ ],
+ "short": true
+}
