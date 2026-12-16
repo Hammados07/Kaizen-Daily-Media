@@ -1,7 +1,15 @@
 {
- "checked": "2026-12-16T08:07:36.238Z",
+ "checked": "2026-12-16T12:30:43.575Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [],
- "followups": []
+ "lastRun": [
+  {
+   "f": "2026-12-16-gap-in-the-table.json",
+   "id": "KrUgN18sLAo",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-16-gap-in-the-table.json: playlist cosmos"
+ ]
 }
