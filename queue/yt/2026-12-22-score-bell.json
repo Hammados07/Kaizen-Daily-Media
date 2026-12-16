@@ -1,0 +1,14 @@
+{
+ "when": "2026-12-22T18:00:00+05:30",
+ "file": "2026-12-22/score-bell.mp4",
+ "title": "How far to trust a test score",
+ "description": "A model scores 90% on 100 test rows. Is that the truth, or luck? Watch the scores pile into a bell.\nFull lesson: https://models.rimilab.com/lessons/central-limit\nSources: Rimi Lab Models central limit theorem lesson and lab; Penn State STAT 414, Lesson 27; Sebastian Raschka, Creating Confidence Intervals for Machine Learning Classifiers.",
+ "tags": [
+  "machine learning",
+  "statistics",
+  "data science",
+  "central limit theorem",
+  "model evaluation"
+ ],
+ "short": true
+}
