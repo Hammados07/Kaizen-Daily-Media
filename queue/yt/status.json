@@ -1,7 +1,15 @@
 {
- "checked": "2026-12-16T19:03:12.071Z",
+ "checked": "2026-12-17T12:30:35.743Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [],
- "followups": []
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
+ "lastRun": [
+  {
+   "f": "2026-12-17-luck-or-real.json",
+   "id": "Japf1kz6seQ",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-17-luck-or-real.json: playlist mba"
+ ]
 }
