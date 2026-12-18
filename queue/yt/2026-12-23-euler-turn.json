@@ -1,0 +1,13 @@
+{
+ "when": "2026-12-23T18:00:00+05:30",
+ "file": "2026-12-23/euler-turn.mp4",
+ "title": "Euler's identity in 40 seconds",
+ "description": "Imaginary growth turns instead of growing. Grow for pi, half a circle, and 1 lands on minus 1.\nExplore it free: https://cosmos.rimilab.com/#/patterns/euler\nSources: Rimi Lab Cosmos Euler's identity lesson and lab.",
+ "tags": [
+  "Euler's identity",
+  "complex numbers",
+  "mathematics",
+  "e and pi"
+ ],
+ "short": true
+}
