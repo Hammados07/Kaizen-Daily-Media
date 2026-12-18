@@ -3,6 +3,16 @@
  "file": "2026-12-18/follow-one-dot.mp4",
  "title": "Follow one dot across the line",
  "description": "A straight line splits two groups. One dot crosses it, and the model says how sure it is. Then the groups wrap into a ring.\nFull lesson: https://models.rimilab.com/lessons/logistic-regression\nSources: Rimi Lab Models logistic regression lesson and lab.",
- "tags": ["logistic regression", "machine learning", "classification", "data science", "probability"],
- "short": true
+ "tags": [
+  "logistic regression",
+  "machine learning",
+  "classification",
+  "data science",
+  "probability"
+ ],
+ "short": true,
+ "videoId": "1NP4GIgTjUs",
+ "privacyStatus": "public",
+ "uploadedAt": "2026-12-18T12:30:41.144Z",
+ "playlistDone": "models"
 }
