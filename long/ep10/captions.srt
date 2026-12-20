@@ -1,0 +1,454 @@
+1
+00:00:01,200 --> 00:00:05,168
+Ten years ago, you put one
+lakh rupees in a bank deposit.
+
+2
+00:00:05,488 --> 00:00:06,960
+You never touched it.
+
+3
+00:00:07,280 --> 00:00:09,307
+Today you open the statement.
+
+4
+00:00:09,627 --> 00:00:12,272
+It says one lakh, fifty-six thousand.
+
+5
+00:00:12,592 --> 00:00:13,979
+You feel richer.
+
+6
+00:00:14,299 --> 00:00:18,565
+Then you go to the market, and the
+money runs out sooner than it used to.
+
+7
+00:00:19,785 --> 00:00:21,236
+Here are the numbers.
+
+8
+00:00:21,556 --> 00:00:23,391
+You put in 1,00,000 rupees.
+
+9
+00:00:23,711 --> 00:00:29,684
+Ten years later, the statement
+shows 1,56,042 rupees.
+
+10
+00:00:30,004 --> 00:00:37,257
+And that money buys what 95,796
+rupees bought on the day you started.
+
+11
+00:00:38,477 --> 00:00:40,717
+The number went up 56 percent.
+
+12
+00:00:41,037 --> 00:00:42,893
+What it can buy went down.
+
+13
+00:00:43,213 --> 00:00:44,899
+How can both be true?
+
+14
+00:00:45,219 --> 00:00:49,187
+Stay to the end, and you can
+check your own savings in the lab.
+
+15
+00:00:50,407 --> 00:00:53,180
+Most of us run a simple race in our heads.
+
+16
+00:00:53,500 --> 00:00:56,145
+The bank pays 6.5 percent a year.
+
+17
+00:00:56,465 --> 00:00:59,047
+Prices rise about 5 percent a year.
+
+18
+00:00:59,367 --> 00:01:01,927
+6.5 is bigger than 5.
+
+19
+00:01:02,247 --> 00:01:03,804
+So your money wins.
+
+20
+00:01:05,024 --> 00:01:06,560
+On paper, it does.
+
+21
+00:01:06,880 --> 00:01:10,485
+Divide the growth of your
+money by the growth of prices.
+
+22
+00:01:10,805 --> 00:01:18,229
+1.065 divided by 1.05 is 1.0143.
+
+23
+00:01:18,549 --> 00:01:21,643
+You are ahead by 1.43 percent a year.
+
+24
+00:01:22,863 --> 00:01:24,612
+Think of it in samosas.
+
+25
+00:01:24,932 --> 00:01:30,031
+Say one costs ₹20 today, so
+one lakh buys 5,000 of them.
+
+26
+00:01:30,351 --> 00:01:36,623
+At 5 percent a year, the same samosa
+costs about ₹33 after ten years.
+
+27
+00:01:36,943 --> 00:01:39,695
+Your money has to grow
+faster than the samosa.
+
+28
+00:01:40,915 --> 00:01:42,579
+So, the first question.
+
+29
+00:01:42,899 --> 00:01:45,245
+The bank pays 6.5 percent.
+
+30
+00:01:45,565 --> 00:01:47,507
+Prices rise 5 percent.
+
+31
+00:01:47,827 --> 00:01:51,880
+After ten years, does your lakh
+buy more samosas, or fewer?
+
+32
+00:01:52,200 --> 00:01:53,416
+Pause and guess.
+
+33
+00:01:57,936 --> 00:01:59,835
+If nobody took a cut, more.
+
+34
+00:02:00,155 --> 00:02:05,872
+The statement would show 1,87,714 rupees.
+
+35
+00:02:06,192 --> 00:02:12,165
+That buys what 1,15,240
+rupees bought at the start.
+
+36
+00:02:12,485 --> 00:02:14,875
+About 15 percent more samosas.
+
+37
+00:02:15,195 --> 00:02:17,669
+So far, the race in your head is right.
+
+38
+00:02:18,889 --> 00:02:20,596
+But look at the statement again.
+
+39
+00:02:20,916 --> 00:02:25,929
+It does not say 1,87,714.
+
+40
+00:02:26,249 --> 00:02:29,876
+It says 1,56,042.
+
+41
+00:02:30,196 --> 00:02:32,735
+Something took a cut, every single year.
+
+42
+00:02:33,955 --> 00:02:36,280
+Interest on a deposit is taxed.
+
+43
+00:02:36,600 --> 00:02:38,904
+Say tax takes 30 percent of it.
+
+44
+00:02:39,224 --> 00:02:43,597
+Then 6.5 percent becomes 4.55 percent.
+
+45
+00:02:43,917 --> 00:02:46,349
+And prices still rise 5 percent.
+
+46
+00:02:46,669 --> 00:02:49,336
+Your money now runs slower than prices.
+
+47
+00:02:50,556 --> 00:02:54,161
+So what do you really earn
+each year, counted in samosas?
+
+48
+00:02:54,481 --> 00:02:55,697
+Pause and guess.
+
+49
+00:03:00,217 --> 00:03:02,628
+Minus 0.43 percent.
+
+50
+00:03:02,948 --> 00:03:06,916
+Every year, your money buys a
+little less than the year before.
+
+51
+00:03:08,136 --> 00:03:09,992
+Here is the whole ten years.
+
+52
+00:03:10,312 --> 00:03:13,277
+The blue line is the
+number on your statement.
+
+53
+00:03:13,597 --> 00:03:15,240
+It climbs every year.
+
+54
+00:03:15,560 --> 00:03:18,376
+The coral line is what
+that number can buy.
+
+55
+00:03:18,696 --> 00:03:22,131
+It slips by a little
+over 400 rupees a year.
+
+56
+00:03:22,451 --> 00:03:24,221
+That is too slow to notice.
+
+57
+00:03:24,541 --> 00:03:29,853
+After ten years, the gap is 60,246 rupees.
+
+58
+00:03:31,073 --> 00:03:35,105
+In samosas, one lakh bought
+5,000 on the first day.
+
+59
+00:03:35,425 --> 00:03:43,959
+Ten years later, your 1,56,042
+rupees buy about 4,790.
+
+60
+00:03:44,279 --> 00:03:48,076
+You saved for ten years and
+ended up with fewer samosas.
+
+61
+00:03:49,296 --> 00:03:50,853
+This number has a name.
+
+62
+00:03:51,173 --> 00:03:53,008
+It is the real return.
+
+63
+00:03:53,328 --> 00:03:55,163
+Take what you keep after tax.
+
+64
+00:03:55,483 --> 00:03:57,957
+Divide by how fast prices rise.
+
+65
+00:03:58,277 --> 00:03:59,579
+Take away one.
+
+66
+00:03:59,899 --> 00:04:07,408
+The economist Irving Fisher wrote about this gap
+between money interest and real interest in 1930.
+
+67
+00:04:08,628 --> 00:04:11,188
+Once you see it, the question changes.
+
+68
+00:04:11,508 --> 00:04:13,236
+Not, how much will I have?
+
+69
+00:04:13,556 --> 00:04:15,348
+But, how much will it buy?
+
+70
+00:04:16,568 --> 00:04:18,189
+So, the last question.
+
+71
+00:04:18,509 --> 00:04:20,451
+Prices rise 5 percent.
+
+72
+00:04:20,771 --> 00:04:23,224
+Tax takes 30 percent of the interest.
+
+73
+00:04:23,544 --> 00:04:26,253
+What interest do you need
+just to stand still?
+
+74
+00:04:26,573 --> 00:04:27,789
+Pause and guess.
+
+75
+00:04:32,309 --> 00:04:34,293
+7.14 percent.
+
+76
+00:04:34,613 --> 00:04:37,536
+That is 5 divided by 0.7.
+
+77
+00:04:37,856 --> 00:04:40,459
+At 6.5 percent you are short.
+
+78
+00:04:40,779 --> 00:04:42,059
+Not by much.
+
+79
+00:04:42,379 --> 00:04:44,533
+But it adds up, year after year.
+
+80
+00:04:45,753 --> 00:04:48,953
+You can try all of this
+in our free MBA lab.
+
+81
+00:04:49,273 --> 00:04:58,127
+Start with 6.5 percent interest, 5 percent prices and
+30 percent tax, and you get the two lines you just saw.
+
+82
+00:04:58,447 --> 00:05:04,377
+Set the tax to zero, and the real
+return turns to plus 1.43 percent.
+
+83
+00:05:04,697 --> 00:05:08,367
+Now put the tax back, and
+leave the money for 30 years.
+
+84
+00:05:09,587 --> 00:05:15,645
+The statement shows 3,79,945 rupees.
+
+85
+00:05:15,965 --> 00:05:21,683
+It buys what 87,911 rupees
+bought at the start.
+
+86
+00:05:22,003 --> 00:05:24,499
+The longer you wait, the wider the gap.
+
+87
+00:05:25,719 --> 00:05:27,297
+Here is a quick rule.
+
+88
+00:05:27,617 --> 00:05:31,351
+Divide 72 by the rate
+at which prices rise.
+
+89
+00:05:31,671 --> 00:05:35,489
+At 5 percent, prices
+double in about 14 years.
+
+90
+00:05:35,809 --> 00:05:40,055
+India's central bank has aimed
+for 4 percent since 2016.
+
+91
+00:05:40,375 --> 00:05:44,577
+Even right on that target,
+prices double in about 18 years.
+
+92
+00:05:45,797 --> 00:05:47,653
+So where did the money go?
+
+93
+00:05:47,973 --> 00:05:49,253
+It never left.
+
+94
+00:05:49,573 --> 00:05:50,832
+The rupees grew.
+
+95
+00:05:51,152 --> 00:05:54,096
+But prices grew faster than
+what the tax left you.
+
+96
+00:05:54,416 --> 00:05:57,360
+The number on your statement
+is not your wealth.
+
+97
+00:05:57,680 --> 00:05:59,088
+What it can buy is.
+
+98
+00:06:00,308 --> 00:06:02,463
+Here is one thing to try today.
+
+99
+00:06:02,783 --> 00:06:05,620
+Take the interest rate
+on your own deposit.
+
+100
+00:06:05,940 --> 00:06:07,945
+Take off the tax you pay on it.
+
+101
+00:06:08,265 --> 00:06:10,783
+Then take off how fast prices rise.
+
+102
+00:06:11,103 --> 00:06:15,476
+If the answer is below zero, your
+savings are quietly shrinking.
+
+103
+00:06:15,796 --> 00:06:17,972
+Now you know which number to watch.
+
+104
+00:06:19,192 --> 00:06:23,139
+The lab is free, at mba.rimilab.com.
+
+105
+00:06:23,459 --> 00:06:26,040
+Next week, a puzzle from the Models lab.
+
