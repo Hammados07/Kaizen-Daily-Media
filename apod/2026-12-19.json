@@ -7,5 +7,17 @@
  "mediaType": "image",
  "page": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
  "picture": null,
- "altChecked": 2
+ "altChecked": 2,
+ "alt": {
+  "query": "solstice sun",
+  "nasaId": "PIA21611",
+  "title": "Saturn's Hexagon as Summer Solstice Approaches",
+  "center": "JPL",
+  "created": "2017-05-24",
+  "description": "These natural color views from NASA's Cassini spacecraft compare the appearance of Saturn's north-polar region in June 2013 and April 2017.  In both views, Saturn's polar hexagon dominates the scene. The comparison shows how clearly the color of the region changed in the interval between the two views, which represents the latter half of Saturn's northern hemisphere spring.  In 2013, the entire interior of the hexagon appeared blue. By 2017, most of the hexagon's interior was covered in yellowish haze, and only the center of the polar vortex retained the blue color. The seasonal arrival of the sun's ultraviolet light triggers the formation of photochemical aerosols, leading to haze formation. The general yellowing of the polar region is believed to be caused by smog particles produced by increasing solar radiation shining on the polar region as Saturn approached the northern summer solstice on May 24, 2017.  Scientists are considering several ideas to explain why the center of the polar vortex remains blue while the rest of the polar region has turned yellow. One idea is that, because the atmosphere in the vortex's interior is the last place in the northern hemisphere to be exposed to spring and summer sunlight, smog particles have not yet changed the color of the region. A second explanation hypothesizes that the polar vortex may have an internal circulation similar to hurricanes on Earth. If the Saturnian polar vortex indeed has an analogous structure to terrestrial hurrica",
+  "page": "https://images.nasa.gov/details/PIA21611",
+  "href": "https://images-assets.nasa.gov/image/PIA21611/PIA21611~orig.jpg",
+  "picture": "apod/2026-12-19-alt.jpg",
+  "askedFor": "solstice sun"
+ }
 }
