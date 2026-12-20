@@ -1,7 +1,15 @@
 {
- "checked": "2026-12-19T14:47:05.950Z",
+ "checked": "2026-12-20T12:58:15.028Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
- "lastRun": [],
- "followups": []
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
+ "lastRun": [
+  {
+   "f": "2026-12-20-golden-myth.json",
+   "id": "IDcp3EB-iiM",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-20-golden-myth.json: playlist cosmos"
+ ]
 }
