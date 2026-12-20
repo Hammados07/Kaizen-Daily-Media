@@ -2,7 +2,7 @@
  "when": "2026-12-25T18:00:00+05:30",
  "file": "2026-12-25/xor-wall.mp4",
  "title": "The gate one neuron can never learn",
- "description": "One neuron learns AND in 5 rounds and OR in 3. XOR beats it: 4 mistakes every round, right on 2 of 4 corners. Two layers fix it in 5 rounds.\nExplore it free: https://models.rimilab.com/#/models/perceptron\nSources: Rimi Lab Models perceptron lesson and lab; Cornell CS4780 perceptron notes; Cornell Virtual Workshop, the XOR problem.",
+ "description": "One neuron learns AND in 5 rounds and OR in 3. XOR beats it: 4 mistakes every round, right on 2 of 4 corners. Two layers fix it in 5 rounds.\nExplore it free: https://models.rimilab.com/lessons/perceptron\nSources: Rimi Lab Models perceptron lesson and lab; Cornell CS4780 perceptron notes; Cornell Virtual Workshop, the XOR problem.",
  "tags": [
   "perceptron",
   "XOR",
