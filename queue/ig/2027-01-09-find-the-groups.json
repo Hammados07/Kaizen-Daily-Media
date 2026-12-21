@@ -1,0 +1,8 @@
+{
+ "when": "2027-01-09T08:30:00+05:30",
+ "type": "REELS",
+ "media": [
+  "https://raw.githubusercontent.com/Hammados07/Kaizen-Daily-Media/main/2027-01-09/find-the-groups.mp4"
+ ],
+ "caption": "A machine finds groups nobody told it about.\n\nIt plants four flags, and every dot picks its nearest one.\n\nThen one start gets stuck and another does not.\n\nSave this for later.\n\nExplore it free: models.rimilab.com (link in bio)\n\nSources: Rimi Lab Models k-means lesson and lab.\n\n#kmeans #machinelearning #clustering #datascience #rimilab"
+}

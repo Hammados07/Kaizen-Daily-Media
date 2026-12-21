@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-09T18:00:00+05:30",
+ "file": "2027-01-09/find-the-groups.mp4",
+ "title": "Watch a machine find groups no one told it about",
+ "description": "Four flags, 180 dots. A bad start ends at a total distance of 128.9. A good start ends at 68.6.\nExplore it free: https://models.rimilab.com/#/models/k-means\nSource: Rimi Lab Models k-means lesson and lab.",
+ "tags": [
+  "machine learning",
+  "k-means",
+  "clustering",
+  "data science",
+  "models"
+ ],
+ "short": true
+}
