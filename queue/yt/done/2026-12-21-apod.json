@@ -3,6 +3,17 @@
  "file": "2026-12-21/apod-2026-12-20.mp4",
  "title": "The Sun sets in a new spot each month",
  "description": "The Sun sets furthest south of west on the December solstice, today. The north gets its least sunlight about now, and days grow longer until June.\nImage: NASA picture, JSC iss074e0795348, NASA/Chris Williams\nEvery day’s picture: https://cosmos.rimilab.com/\nToday’s APOD photo is by Aaron Wilhelm: https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/. To use it, please ask the owner.",
- "tags": ["astronomy", "space", "nasa", "apod", "solstice", "sunset"],
- "short": true
+ "tags": [
+  "astronomy",
+  "space",
+  "nasa",
+  "apod",
+  "solstice",
+  "sunset"
+ ],
+ "short": true,
+ "videoId": "2wlfCvyn2cg",
+ "privacyStatus": "public",
+ "uploadedAt": "2026-12-21T05:57:22.531Z",
+ "playlistDone": "apod"
 }
