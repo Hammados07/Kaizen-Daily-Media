@@ -7,5 +7,17 @@
  "mediaType": "image",
  "page": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
  "picture": null,
- "altChecked": 2
+ "altChecked": 2,
+ "alt": {
+  "query": "barred spiral galaxy",
+  "nasaId": "PIA07909",
+  "title": "Face on Barred and Ringed Spiral Galaxy NGC 3351",
+  "center": "JPL",
+  "created": "2005-05-05",
+  "description": "This ultraviolet image from NASA Galaxy Evolution Explorer left and visual image right of the face on barred and ringed spiral galaxy NGC 3351 M95.",
+  "page": "https://images.nasa.gov/details/PIA07909",
+  "href": "https://images-assets.nasa.gov/image/PIA07909/PIA07909~orig.jpg",
+  "picture": "apod/2026-12-21-alt.jpg",
+  "askedFor": "barred spiral galaxy"
+ }
 }
