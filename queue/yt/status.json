@@ -1,15 +1,7 @@
 {
- "checked": "2026-12-22T12:30:43.357Z",
+ "checked": "2026-12-22T17:49:06.555Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [
-  {
-   "f": "2026-12-22-score-bell.json",
-   "id": "cT6aluX0uRY",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-12-22-score-bell.json: playlist models"
- ]
+ "lastRun": [],
+ "followups": []
 }
