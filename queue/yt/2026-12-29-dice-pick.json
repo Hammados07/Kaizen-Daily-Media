@@ -1,0 +1,14 @@
+{
+ "when": "2026-12-29T18:00:00+05:30",
+ "file": "2026-12-29/dice-pick.mp4",
+ "title": "A machine picks its move with dice",
+ "description": "Random games point at the centre of a tic-tac-toe board. The winning move is the corner. A search tree fixes it: 1,303 of 2,000 games go to the corner.\nFull lesson: https://models.rimilab.com/lessons/mcts\nSources: Rimi Lab Models Monte Carlo tree search lesson and lab; Silver et al., Nature 529 (2016).",
+ "tags": [
+  "monte carlo tree search",
+  "machine learning",
+  "alphago",
+  "tic-tac-toe",
+  "AI"
+ ],
+ "short": true
+}

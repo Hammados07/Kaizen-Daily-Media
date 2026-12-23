@@ -1,0 +1,8 @@
+{
+ "when": "2026-12-29T08:30:00+05:30",
+ "type": "REELS",
+ "media": [
+  "https://raw.githubusercontent.com/Hammados07/Kaizen-Daily-Media/main/2026-12-29/dice-pick.mp4"
+ ],
+ "caption": "A machine picks its move with dice, in 40 seconds.\n\nIt plays thousands of random games. The dice point at the wrong square.\n\nWatch what fixes it.\n\nSave this for later.\n\nExplore it free: models.rimilab.com (link in bio)\n\nSources: Rimi Lab Models Monte Carlo tree search lesson and lab; Silver et al., Nature 529 (2016).\n\n#montecarlo #machinelearning #alphago #ai #rimilab"
+}
