@@ -1,15 +1,15 @@
 {
- "checked": "2026-12-23T10:31:20.147Z",
+ "checked": "2026-12-23T12:30:38.621Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
+ "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
  "lastRun": [
   {
-   "f": "2026-12-23-apod.json",
-   "id": "PI5rf7WquiI",
+   "f": "2026-12-23-euler-turn.json",
+   "id": "PW4LWy8v_NY",
    "privacy": "public"
   }
  ],
  "followups": [
-  "2026-12-23-apod.json: playlist apod"
+  "2026-12-23-euler-turn.json: playlist cosmos"
  ]
 }
