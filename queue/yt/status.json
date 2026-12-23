@@ -1,15 +1,7 @@
 {
- "checked": "2026-12-23T12:30:38.621Z",
+ "checked": "2026-12-23T17:40:18.762Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [
-  {
-   "f": "2026-12-23-euler-turn.json",
-   "id": "PW4LWy8v_NY",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-12-23-euler-turn.json: playlist cosmos"
- ]
+ "lastRun": [],
+ "followups": []
 }
