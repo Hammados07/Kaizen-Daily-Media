@@ -7,5 +7,17 @@
  "mediaType": "image",
  "page": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
  "picture": null,
- "altChecked": 2
+ "altChecked": 2,
+ "alt": {
+  "query": "supernova remnant",
+  "nasaId": "ctb1cgpsvla",
+  "title": "CTB 1 supernova remnant",
+  "center": "GSFC",
+  "created": "2019-03-19",
+  "description": "The CTB 1 supernova remnant resembles a ghostly bubble in this image, which combines new 1.5 gigahertz observations from the Very Large Array (VLA) radio telescope (orange, near center) with older observations from the Dominion Radio Astrophysical Observatory’s Canadian Galactic Plane Survey (1.42 gigahertz, magenta and yellow; 408 megahertz, green) and infrared data (blue). The VLA data clearly reveal the straight, glowing trail from pulsar J0002+6216 and the curved rim of the remnant’s shell. CTB 1 is about half a degree across, the apparent size of a full Moon. Credits: Composite by Jayanne English, University of Manitoba, using data from NRAO/F. Schinzel et al., DRAO/Canadian Galactic Plane Survey and NASA/IRAS  More info: https://go.nasa.gov/2TKpyWF",
+  "page": "https://images.nasa.gov/details/ctb1cgpsvla",
+  "href": "https://images-assets.nasa.gov/image/ctb1cgpsvla/ctb1cgpsvla~large.jpg",
+  "picture": "apod/2026-12-23-alt.jpg",
+  "askedFor": "supernova remnant"
+ }
 }
