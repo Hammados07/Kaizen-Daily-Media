@@ -9,15 +9,15 @@
  "picture": null,
  "altChecked": 2,
  "alt": {
-  "query": "supernova remnant",
-  "nasaId": "ctb1cgpsvla",
-  "title": "CTB 1 supernova remnant",
-  "center": "GSFC",
-  "created": "2019-03-19",
-  "description": "The CTB 1 supernova remnant resembles a ghostly bubble in this image, which combines new 1.5 gigahertz observations from the Very Large Array (VLA) radio telescope (orange, near center) with older observations from the Dominion Radio Astrophysical Observatory’s Canadian Galactic Plane Survey (1.42 gigahertz, magenta and yellow; 408 megahertz, green) and infrared data (blue). The VLA data clearly reveal the straight, glowing trail from pulsar J0002+6216 and the curved rim of the remnant’s shell. CTB 1 is about half a degree across, the apparent size of a full Moon. Credits: Composite by Jayanne English, University of Manitoba, using data from NRAO/F. Schinzel et al., DRAO/Canadian Galactic Plane Survey and NASA/IRAS  More info: https://go.nasa.gov/2TKpyWF",
-  "page": "https://images.nasa.gov/details/ctb1cgpsvla",
-  "href": "https://images-assets.nasa.gov/image/ctb1cgpsvla/ctb1cgpsvla~large.jpg",
+  "query": "Chandra supernova remnant",
+  "nasaId": "0200145",
+  "title": "History of Chandra X-Ray Observatory",
+  "center": "MSFC",
+  "created": "2000-11-01",
+  "description": "This image is a color composite of the supernova remnant E0102-72: x-ray (blue), optical (green), and radio (red). E0102-72 is the remnant of a star that exploded in a nearby galaxy known as the Small Magellanic Cloud. The star exploded outward at speeds in excess of 20 million kilometers per hour (12 million mph) and collided with surrounding gas. This collision produced two shock waves, or cosmic sonic booms, one traveling outward, and the other rebounding back into the material ejected by the explosion. The radio image, shown in red, was made using the Australia Telescope Compact Array. The radio waves are due to extremely high-energy electrons spiraling around magnetic field lines in the gas and trace the outward moving shock wave. The Chandra X-ray Observatory image, shown in blue, shows gas that has been heated to millions of degrees by the rebounding, or reverse shock wave. The x-ray data show that this gas is rich in oxygen and neon. These elements were created by nuclear reactions inside the star and hurled into space by the supernova. The Hubble Space Telescope optical image, shown in green, shows dense clumps of oxygen gas that have \"cooled\" to about 30,000 degrees. Photo Credit: X-ray (NASA/CXC/SAO); optical (NASA/HST): radio: (ACTA)",
+  "page": "https://images.nasa.gov/details/0200145",
+  "href": "https://images-assets.nasa.gov/image/0200145/0200145~large.jpg",
   "picture": "apod/2026-12-23-alt.jpg",
-  "askedFor": "supernova remnant"
+  "askedFor": "Chandra supernova remnant"
  }
 }
