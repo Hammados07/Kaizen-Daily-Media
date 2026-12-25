@@ -1,0 +1,10 @@
+{
+ "when": "2026-12-25T08:30:00+05:30",
+ "type": "REELS",
+ "media": [
+  "https://raw.githubusercontent.com/Hammados07/Kaizen-Daily-Media/main/2026-12-25/xor-wall.mp4"
+ ],
+ "caption": "The gate one neuron can't learn.\n\nIt learns AND in 5 rounds. It learns OR in 3.\n\nThen it meets one gate that beats it every time, and the fix is one idea.\n\nSave this for later.\n\nExplore it free: models.rimilab.com (link in bio)\n\nSources: Rimi Lab Models perceptron lesson and lab (step 1, 30 rounds). Cornell CS4780 perceptron notes. Cornell Virtual Workshop, the XOR problem.\n\n#perceptron #xor #neuralnetworks #machinelearning #rimilab",
+ "publishedId": "18410839819206217",
+ "publishedAt": "2026-12-25T03:01:07.811Z"
+}
