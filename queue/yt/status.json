@@ -1,15 +1,7 @@
 {
- "checked": "2026-12-25T12:30:42.645Z",
+ "checked": "2026-12-25T17:14:17.957Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [
-  {
-   "f": "2026-12-25-xor-wall.json",
-   "id": "_Hz7cQGe8z0",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-12-25-xor-wall.json: playlist models"
- ]
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
+ "lastRun": [],
+ "followups": []
 }
