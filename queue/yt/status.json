@@ -1,15 +1,7 @@
 {
- "checked": "2026-12-26T12:30:47.684Z",
+ "checked": "2026-12-26T15:49:01.532Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [
-  {
-   "f": "2026-12-26-thirty-steps.json",
-   "id": "K6SSt8YgGEw",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-12-26-thirty-steps.json: playlist cosmos"
- ]
+ "lastRun": [],
+ "followups": []
 }
