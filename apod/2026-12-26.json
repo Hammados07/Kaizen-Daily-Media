@@ -7,5 +7,17 @@
  "mediaType": "image",
  "page": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
  "picture": null,
- "altChecked": 2
+ "altChecked": 2,
+ "alt": {
+  "query": "Orion constellation",
+  "nasaId": "sts054-97-018",
+  "title": "STS-54 astronomical observation of the constellation Orion",
+  "center": "JSC",
+  "created": "1993-01-19",
+  "description": "STS054-97-018 (13-19 Jan 1993) --- The STS-54 crew used a handheld 70mm camera to record this view of the constellation Orion. Five astronauts spent six days aboard the Space Shuttle Endeavour in Earth orbit.",
+  "page": "https://images.nasa.gov/details/sts054-97-018",
+  "href": "https://images-assets.nasa.gov/image/sts054-97-018/sts054-97-018~large.jpg",
+  "picture": "apod/2026-12-26-alt.jpg",
+  "askedFor": "Orion constellation"
+ }
 }
