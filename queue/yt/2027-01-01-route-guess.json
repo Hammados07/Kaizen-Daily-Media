@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-01T18:00:00+05:30",
+ "file": "2027-01-01/route-guess.mp4",
+ "title": "Find the shortest way in 40 seconds",
+ "description": "Breadth-first search checks 95 squares of a maze to find a 20 step route. Greedy search takes 38 steps. A* finds the 20 step route after 53 squares.\nFull lesson: https://models.rimilab.com/lessons/route-search\nSources: Rimi Lab Models breadth-first search and A* lesson and lab.",
+ "tags": [
+  "A* search",
+  "pathfinding",
+  "algorithms",
+  "machine learning",
+  "AI"
+ ],
+ "short": true
+}
