@@ -1,0 +1,515 @@
+1
+00:00:01,200 --> 00:00:03,781
+Sixty dots of light hang in the dark.
+
+2
+00:00:04,101 --> 00:00:07,515
+You need one line that
+runs close to all of them.
+
+3
+00:00:07,835 --> 00:00:10,075
+But your helpers are almost useless.
+
+4
+00:00:10,395 --> 00:00:13,893
+Each one may ask a single
+yes or no question.
+
+5
+00:00:14,213 --> 00:00:15,643
+That is all it can do.
+
+6
+00:00:16,863 --> 00:00:19,465
+Now give the machine
+twenty of these helpers.
+
+7
+00:00:19,785 --> 00:00:23,220
+Together they remove 91% of the mistake.
+
+8
+00:00:23,540 --> 00:00:27,017
+And nineteen of them never
+see a single real answer.
+
+9
+00:00:28,237 --> 00:00:31,053
+How can weak helpers
+add up to a strong one?
+
+10
+00:00:31,373 --> 00:00:35,043
+And why does trusting each of
+them less give a better line?
+
+11
+00:00:35,363 --> 00:00:38,797
+The lab where you can run
+it yourself is at the end.
+
+12
+00:00:40,017 --> 00:00:41,788
+Start with the simplest guess.
+
+13
+00:00:42,108 --> 00:00:44,924
+A flat line at the average
+height of the dots.
+
+14
+00:00:45,244 --> 00:00:48,743
+To score a line, square each
+gap and take the average.
+
+15
+00:00:49,063 --> 00:00:52,839
+For the flat line, that miss is 0.807.
+
+16
+00:00:54,059 --> 00:00:55,829
+Now bring in one helper.
+
+17
+00:00:56,149 --> 00:00:58,005
+It picks its best question.
+
+18
+00:00:58,325 --> 00:01:00,096
+Left of this line, or right?
+
+19
+00:01:00,416 --> 00:01:02,528
+Each side gets its own height.
+
+20
+00:01:02,848 --> 00:01:05,685
+The miss drops to 0.343.
+
+21
+00:01:06,905 --> 00:01:09,103
+So the obvious plan is a crowd.
+
+22
+00:01:09,423 --> 00:01:11,065
+Hire twenty helpers.
+
+23
+00:01:11,385 --> 00:01:13,369
+Let each one study the dots.
+
+24
+00:01:13,689 --> 00:01:15,823
+Then average their twenty answers.
+
+25
+00:01:16,143 --> 00:01:17,956
+More helpers, less mistake.
+
+26
+00:01:18,276 --> 00:01:19,065
+Right?
+
+27
+00:01:20,285 --> 00:01:21,949
+So, the first question.
+
+28
+00:01:22,269 --> 00:01:26,984
+Twenty helpers study the same sixty
+dots, and you average their answers.
+
+29
+00:01:27,304 --> 00:01:28,712
+What is the miss now?
+
+30
+00:01:29,032 --> 00:01:30,248
+Pause and guess.
+
+31
+00:01:34,768 --> 00:01:36,176
+Watch what happens.
+
+32
+00:01:36,496 --> 00:01:38,757
+Every helper sees the same dots.
+
+33
+00:01:39,077 --> 00:01:43,387
+So every helper finds the same
+best question, in the same place.
+
+34
+00:01:44,607 --> 00:01:48,425
+One helper gave a miss of 0.343.
+
+35
+00:01:48,745 --> 00:01:51,732
+Twenty helpers give 0.343.
+
+36
+00:01:52,052 --> 00:01:53,524
+Not a little better.
+
+37
+00:01:53,844 --> 00:01:55,316
+Exactly the same.
+
+38
+00:01:55,636 --> 00:01:58,857
+Twenty copies of one answer
+is still one answer.
+
+39
+00:02:00,077 --> 00:02:02,552
+So change what each helper studies.
+
+40
+00:02:02,872 --> 00:02:04,856
+Helper one studies the dots.
+
+41
+00:02:05,176 --> 00:02:07,629
+Helper two never looks at the dots.
+
+42
+00:02:07,949 --> 00:02:10,339
+It looks only at what is still wrong.
+
+43
+00:02:10,659 --> 00:02:14,072
+Each thread of light here
+is one dot's leftover miss.
+
+44
+00:02:15,292 --> 00:02:16,636
+One more rule.
+
+45
+00:02:16,956 --> 00:02:19,111
+We never trust a helper fully.
+
+46
+00:02:19,431 --> 00:02:21,671
+We add only half of what it says.
+
+47
+00:02:21,991 --> 00:02:24,145
+That half is called the learning rate.
+
+48
+00:02:24,465 --> 00:02:29,436
+One helper at half trust
+brings the miss to 0.459.
+
+49
+00:02:30,656 --> 00:02:34,816
+Helper two asks its question
+where the biggest misses are left.
+
+50
+00:02:35,136 --> 00:02:37,888
+The miss falls to 0.369.
+
+51
+00:02:38,208 --> 00:02:41,024
+Helper three, 0.322.
+
+52
+00:02:41,344 --> 00:02:44,843
+After five helpers, 0.233.
+
+53
+00:02:46,063 --> 00:02:47,449
+Think of a tailor.
+
+54
+00:02:47,769 --> 00:02:50,329
+The first fitting gets
+the shirt roughly right.
+
+55
+00:02:50,649 --> 00:02:53,551
+The next fitting fixes
+only what is still loose.
+
+56
+00:02:53,871 --> 00:02:55,556
+Nobody cuts a new shirt.
+
+57
+00:02:55,876 --> 00:02:58,735
+Each visit fixes what the last one left.
+
+58
+00:02:59,955 --> 00:03:01,235
+Second question.
+
+59
+00:03:01,555 --> 00:03:05,757
+Twenty helpers, each studying what
+is left, each trusted by half.
+
+60
+00:03:06,077 --> 00:03:08,936
+The miss started at 0.807.
+
+61
+00:03:09,256 --> 00:03:10,771
+How much is left?
+
+62
+00:03:11,091 --> 00:03:12,307
+Pause and guess.
+
+63
+00:03:16,827 --> 00:03:18,939
+0.072.
+
+64
+00:03:19,259 --> 00:03:21,819
+91% of the mistake is gone.
+
+65
+00:03:22,139 --> 00:03:26,277
+The same twenty helpers that
+failed as a crowd win as a relay.
+
+66
+00:03:27,497 --> 00:03:28,649
+Here it is.
+
+67
+00:03:28,969 --> 00:03:32,553
+The dashed line is the true
+curve the dots came from.
+
+68
+00:03:32,873 --> 00:03:36,948
+After twenty helpers, the
+staircase sits almost on top of it.
+
+69
+00:03:38,168 --> 00:03:40,045
+So why only half trust?
+
+70
+00:03:40,365 --> 00:03:42,179
+Full trust falls faster.
+
+71
+00:03:42,499 --> 00:03:46,189
+After twenty helpers, 0.059.
+
+72
+00:03:46,509 --> 00:03:49,709
+After eighty, 0.037.
+
+73
+00:03:50,029 --> 00:03:51,693
+So full trust wins.
+
+74
+00:03:52,013 --> 00:03:53,101
+Or does it?
+
+75
+00:03:54,321 --> 00:03:57,927
+Look closely at the full trust
+line after eighty helpers.
+
+76
+00:03:58,247 --> 00:04:00,487
+It does not follow a smooth curve.
+
+77
+00:04:00,807 --> 00:04:03,537
+It jumps up and down to touch single dots.
+
+78
+00:04:04,757 --> 00:04:06,272
+Here is the giveaway.
+
+79
+00:04:06,592 --> 00:04:09,216
+Every dot carries a little random wobble.
+
+80
+00:04:09,536 --> 00:04:14,869
+The true curve itself misses
+these sixty dots by 0.074.
+
+81
+00:04:15,189 --> 00:04:19,605
+So a line that scores lower than
+the truth is not finding the curve.
+
+82
+00:04:19,925 --> 00:04:21,760
+It is learning the wobble.
+
+83
+00:04:22,980 --> 00:04:24,281
+Last question.
+
+84
+00:04:24,601 --> 00:04:29,444
+Take 1,000 new dots from the same
+curve, never seen by any helper.
+
+85
+00:04:29,764 --> 00:04:32,260
+After eighty helpers, which misses less?
+
+86
+00:04:32,580 --> 00:04:35,247
+Full trust, or trust 0.3?
+
+87
+00:04:35,567 --> 00:04:36,783
+Pause and guess.
+
+88
+00:04:41,303 --> 00:04:43,201
+Trust 0.3 wins.
+
+89
+00:04:43,521 --> 00:04:48,257
+On new dots, full trust misses by 0.096.
+
+90
+00:04:48,577 --> 00:04:52,929
+Trust 0.3 misses by 0.078.
+
+91
+00:04:53,249 --> 00:04:56,257
+So full trust misses 22% more.
+
+92
+00:04:56,577 --> 00:04:59,863
+The best score on old dots
+belonged to the worse line.
+
+93
+00:05:01,083 --> 00:05:02,875
+This is gradient boosting.
+
+94
+00:05:03,195 --> 00:05:04,773
+Start with a flat guess.
+
+95
+00:05:05,093 --> 00:05:07,461
+Fit a tiny helper to what is still wrong.
+
+96
+00:05:07,781 --> 00:05:09,552
+Add a small part of it.
+
+97
+00:05:09,872 --> 00:05:10,811
+Repeat.
+
+98
+00:05:11,131 --> 00:05:14,373
+It was written up as a method in 2001.
+
+99
+00:05:15,593 --> 00:05:16,809
+Why gradient?
+
+100
+00:05:17,129 --> 00:05:20,564
+Each leftover points downhill,
+toward a smaller miss.
+
+101
+00:05:20,884 --> 00:05:23,657
+So every helper is one step down a slope.
+
+102
+00:05:23,977 --> 00:05:28,884
+Small steps mean no single helper
+can make one big, confident mistake.
+
+103
+00:05:30,104 --> 00:05:32,216
+Try it in our free Models lab.
+
+104
+00:05:32,536 --> 00:05:36,419
+At zero helpers, the miss is 0.807.
+
+105
+00:05:36,739 --> 00:05:37,869
+Step to one.
+
+106
+00:05:38,189 --> 00:05:39,320
+Then five.
+
+107
+00:05:39,640 --> 00:05:47,384
+At twenty helpers and half trust, the
+lab shows 0.072, with 91% removed.
+
+108
+00:05:47,704 --> 00:05:54,467
+Drop trust to 0.1, and after twenty
+helpers the miss is still 0.306.
+
+109
+00:05:55,687 --> 00:05:58,908
+So how do weak helpers
+add up to a strong one?
+
+110
+00:05:59,228 --> 00:06:00,593
+Not by voting.
+
+111
+00:06:00,913 --> 00:06:04,561
+A crowd that studies the same
+thing makes the same mistake.
+
+112
+00:06:04,881 --> 00:06:09,105
+A relay works because each helper
+fixes only what is still wrong.
+
+113
+00:06:09,425 --> 00:06:12,881
+Small trust keeps any one of
+them from chasing the noise.
+
+114
+00:06:14,101 --> 00:06:16,256
+Here is one thing to try today.
+
+115
+00:06:16,576 --> 00:06:18,453
+Take a piece of your own work.
+
+116
+00:06:18,773 --> 00:06:19,904
+Don't redo it.
+
+117
+00:06:20,224 --> 00:06:23,445
+Find what is still most wrong,
+and fix a little of it.
+
+118
+00:06:23,765 --> 00:06:24,960
+Then look again.
+
+119
+00:06:26,180 --> 00:06:30,148
+The lab is free, at models.rimilab.com.
+
+120
+00:06:30,468 --> 00:06:33,220
+Next week, a puzzle from the Cosmos lab.
+
