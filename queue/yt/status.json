@@ -1,15 +1,16 @@
 {
- "checked": "2026-12-27T12:30:40.882Z",
+ "checked": "2026-12-27T14:31:48.348Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
+ "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
  "lastRun": [
   {
-   "f": "2026-12-27-orbit-climb.json",
-   "id": "moulzvS2m6s",
+   "f": "2026-12-27-ep11.json",
+   "id": "QSGVqOWpmzI",
    "privacy": "public"
   }
  ],
  "followups": [
-  "2026-12-27-orbit-climb.json: playlist cosmos"
+  "2026-12-27-ep11.json: playlist explainers",
+  "2026-12-27-ep11.json: captions"
  ]
 }
