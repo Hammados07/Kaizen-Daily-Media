@@ -1,15 +1,7 @@
 {
- "checked": "2026-12-28T12:30:42.382Z",
+ "checked": "2026-12-28T19:31:28.707Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
- "lastRun": [
-  {
-   "f": "2026-12-28-bullwhip.json",
-   "id": "zxTmrJIt5no",
-   "privacy": "public"
-  }
- ],
- "followups": [
-  "2026-12-28-bullwhip.json: playlist mba"
- ]
+ "lastRun": [],
+ "followups": []
 }
