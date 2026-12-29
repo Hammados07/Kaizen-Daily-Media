@@ -1,7 +1,15 @@
 {
- "checked": "2026-12-28T19:31:28.707Z",
+ "checked": "2026-12-29T12:30:32.650Z",
  "signedIn": true,
- "scope": "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
- "lastRun": [],
- "followups": []
+ "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
+ "lastRun": [
+  {
+   "f": "2026-12-29-dice-pick.json",
+   "id": "Deavpy-NvUg",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-29-dice-pick.json: playlist models"
+ ]
 }
