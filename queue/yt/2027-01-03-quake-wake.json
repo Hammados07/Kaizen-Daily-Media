@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-03T18:00:00+05:30",
+ "file": "2027-01-03/quake-wake.mp4",
+ "title": "Follow one earthquake in 40 seconds",
+ "description": "Plates creep a few centimetres a year. The edge sticks, stress builds, and the rock slips. Each step up in magnitude releases about 32 times more energy, so two steps is about 1,000 times.\nExplore it free: https://cosmos.rimilab.com/\nSources: USGS (how fast plates move; magnitude and energy), British Geological Survey (what causes earthquakes).",
+ "tags": [
+  "earthquake",
+  "plate tectonics",
+  "geology",
+  "earth science",
+  "Cosmos"
+ ],
+ "short": true
+}
