@@ -1,7 +1,15 @@
 {
- "checked": "2026-12-29T18:12:26.797Z",
+ "checked": "2026-12-30T11:24:37.071Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [],
- "followups": []
+ "lastRun": [
+  {
+   "f": "2026-12-30-apod.json",
+   "id": "gMa51p8ZNBU",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-30-apod.json: playlist apod"
+ ]
 }
