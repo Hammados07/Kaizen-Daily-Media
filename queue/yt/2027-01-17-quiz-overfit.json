@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-17T18:00:00+05:30",
+ "file": "2027-01-17/quiz-overfit.mp4",
+ "title": "99% in training, 70% on new data. Why?",
+ "description": "A model gets 99% right in training and 70% on new data. What went wrong? Five seconds on the clock. Comment your answer.\nFive free questions, with the reason after each one: https://rimilab.com/test.html#/ai-foundations\nLearn it free with labs you can run: https://rimilab.com/",
+ "tags": [
+  "machine learning",
+  "ai quiz",
+  "data science",
+  "model training"
+ ],
+ "short": true,
+ "playlist": "quiz"
+}

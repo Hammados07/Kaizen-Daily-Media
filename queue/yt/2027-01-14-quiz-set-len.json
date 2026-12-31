@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-14T18:00:00+05:30",
+ "file": "2027-01-14/quiz-set-len.mp4",
+ "title": "Python: what does this one line print?",
+ "description": "What does print(len({1, 2, 2, 3})) show? Five seconds on the clock. Comment your answer.\nFive free questions, with the reason after each one: https://rimilab.com/test.html#/languages\nLearn it free with labs you can run: https://rimilab.com/",
+ "tags": [
+  "python",
+  "python quiz",
+  "learn python",
+  "coding"
+ ],
+ "short": true,
+ "playlist": "quiz"
+}

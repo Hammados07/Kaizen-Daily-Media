@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-07T18:00:00+05:30",
+ "file": "2027-01-07/quiz-js-plus.mp4",
+ "title": "What does \"5\" + 1 print in JavaScript?",
+ "description": "What does \"5\" + 1 print in JavaScript? Five seconds on the clock. Comment your answer.\nFive free questions, with the reason after each one: https://rimilab.com/test.html#/languages\nLearn it free with labs you can run: https://rimilab.com/",
+ "tags": [
+  "javascript",
+  "coding quiz",
+  "learn to code",
+  "programming"
+ ],
+ "short": true,
+ "playlist": "quiz"
+}

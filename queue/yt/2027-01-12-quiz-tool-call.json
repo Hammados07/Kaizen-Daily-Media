@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-12T18:00:00+05:30",
+ "file": "2027-01-12/quiz-tool-call.mp4",
+ "title": "An AI agent uses a tool. Who runs it?",
+ "description": "An AI agent uses a tool. Who really runs it? Five seconds on the clock. Comment your answer.\nFive free questions, with the reason after each one: https://rimilab.com/test.html#/agentic-ai\nLearn it free with labs you can run: https://rimilab.com/",
+ "tags": [
+  "ai agents",
+  "agentic ai",
+  "tool calling",
+  "llm"
+ ],
+ "short": true,
+ "playlist": "quiz"
+}
