@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-05T18:00:00+05:30",
+ "file": "2027-01-05/next-letter.mp4",
+ "title": "Teach a machine to write in 40 seconds",
+ "description": "A tiny model reads one book and guesses the next letter. With 2 letters of memory it writes noise. With 5 it writes real words. With 12 it copies the book.\nFull lesson: https://models.rimilab.com/lessons/next-token\nSources: Rimi Lab Models next-token lesson and lab (Pride and Prejudice, Jane Austen, 1813); Carlini et al., Extracting Training Data from Large Language Models, USENIX Security 2021.",
+ "tags": [
+  "language model",
+  "next word prediction",
+  "machine learning",
+  "gpt-2",
+  "AI"
+ ],
+ "short": true
+}

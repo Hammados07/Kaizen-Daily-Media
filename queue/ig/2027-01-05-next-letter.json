@@ -1,0 +1,8 @@
+{
+ "when": "2027-01-05T08:30:00+05:30",
+ "type": "REELS",
+ "media": [
+  "https://raw.githubusercontent.com/Hammados07/Kaizen-Daily-Media/main/2027-01-05/next-letter.mp4"
+ ],
+ "caption": "Teach a machine to write in 40 seconds.\n\nIt reads one book and guesses the next letter.\n\nToo little memory is noise. Too much is something else.\n\nSave this for later.\n\nExplore it free: models.rimilab.com (link in bio)\n\nSources: Rimi Lab Models next-token lesson and lab (Pride and Prejudice, Jane Austen, 1813); Carlini et al., USENIX Security 2021.\n\n#languagemodels #machinelearning #nextword #generativeai #rimilab"
+}
