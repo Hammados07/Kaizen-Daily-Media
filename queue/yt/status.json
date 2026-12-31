@@ -1,7 +1,15 @@
 {
- "checked": "2026-12-30T18:39:24.766Z",
+ "checked": "2026-12-31T15:10:45.807Z",
  "signedIn": true,
  "scope": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
- "lastRun": [],
- "followups": []
+ "lastRun": [
+  {
+   "f": "2026-12-31-old-way-open.json",
+   "id": "Fkt1GUsB-u0",
+   "privacy": "public"
+  }
+ ],
+ "followups": [
+  "2026-12-31-old-way-open.json: playlist mba"
+ ]
 }
