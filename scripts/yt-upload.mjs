@@ -6,7 +6,7 @@
 //   backfill: puts every public video already on the channel into its lab's playlist (needs youtube.force-ssl).
 // Queue: queue/yt/<name>.json = {"when": "<ISO time with offset>", "file": "<repo path to the mp4>",
 //   "title": "...", "description": "...", "tags": ["..."], "short": true, "thumbnail": "<optional repo path to a jpg>",
-//   "captions": "<optional repo path to an .srt>", "playlist": "<optional: mba | models | cosmos | apod | explainers>"}
+//   "captions": "<optional repo path to an .srt>", "playlist": "<optional: mba | models | cosmos | apod | quiz | explainers>"}
 // Playlist ids and which videos are already in them are kept in queue/yt-state.json.
 // Every upload ends with the "Like and subscribe" card (4 s on Shorts, 10 s on explainers) (scripts/endcard.mjs), unless the entry says "endcard": false.
 // Uploaded entries move to queue/yt/done/ with the video id. Results are written to queue/yt/status.json.
@@ -38,6 +38,7 @@ export const PLAYLISTS = {
   models: ['Rimi Lab Models', 'Machine learning and AI you can try: Shorts from the free labs at models.rimilab.com.'],
   cosmos: ['Rimi Lab Cosmos', 'The physics of everything you see: Shorts from the free labs at cosmos.rimilab.com.'],
   apod: ['NASA picture of the day', 'One space picture a day, explained in plain words. Every day\u2019s picture: cosmos.rimilab.com.'],
+  quiz: ['Rimi Lab quiz: test yourself', 'One question, five seconds. AI, agents, SQL, Python and business. Take the free check at rimilab.com/test.html.'],
   explainers: ['Rimi Lab explainers', 'Five-minute explainers, one idea at a time, with a free lab to try it yourself at rimilab.com.'],
 };
 // Which playlist a video belongs to, from its queue entry or from its title and description on the channel.
@@ -141,11 +142,15 @@ async function upload(T, q0) {
   try { return await send(T, q); } finally { if (tmp) rmSync(tmp, { force: true }); }
 }
 
+// Every video points at the free check and the channel, so a viewer always has a next step.
+const FOOTER = '\n\nTest yourself free: https://rimilab.com/test.html\nLearn AI, SQL, Python and business with free labs: https://rimilab.com/';
+export const withFooter = (d = '') => (/rimilab\.com\/test/.test(d) ? d : d.trimEnd() + FOOTER);
+
 async function send(T, q) {
   const size = statSync(q.file).size;
   const title = (q.title + (q.short && !/#shorts/i.test(q.title) ? ' #shorts' : '')).slice(0, 100);
   const meta = {
-    snippet: { title, description: (q.description || '').slice(0, 5000), tags: q.tags || [], categoryId: q.categoryId || '27' },
+    snippet: { title, description: withFooter(q.description).slice(0, 5000), tags: q.tags || [], categoryId: q.categoryId || '27' },
     status: { privacyStatus: q.privacy || 'public', selfDeclaredMadeForKids: false, containsSyntheticMedia: false },
   };
   const start = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {

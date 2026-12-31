@@ -2,7 +2,8 @@
 // The token lives only in the IG_TOKEN secret. Usage: node scripts/ig-publish.mjs check | publish
 // Queue: queue/ig/<name>.json = {"when": "<ISO time with offset>", "type": "REELS" | "IMAGE" | "CAROUSEL",
 //   "media": ["https://raw.githubusercontent.com/..."], "caption": "..."}. Published entries move to queue/ig/done/.
-import { readdirSync, readFileSync, writeFileSync, renameSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync, renameSync, mkdirSync } from 'node:fs';
+import { catchUp } from './ig-catchup.mjs';
 const T = (process.env.IG_TOKEN || '').trim();
 // IGAA... tokens come from Instagram login (graph.instagram.com); EAA... tokens from Facebook login (graph.facebook.com).
 const FB = T.startsWith('EAA'), API = FB ? 'https://graph.facebook.com/v23.0' : 'https://graph.instagram.com';
@@ -60,6 +61,13 @@ if (mode === 'dry') { // makes a Reel container from a known video and waits for
   writeFileSync('queue/ig/status.json', JSON.stringify(st, null, 1) + '\n'); console.log('dry run: container ready, not published'); process.exit(0);
 }
 const now = Date.now();
+// Instagram accepted the token, so anything missed while it was broken can be rescheduled or dropped.
+const waiting = readdirSync('queue/ig').filter((f) => f.endsWith('.json') && f !== 'status.json').map((f) => ({ f, q: JSON.parse(readFileSync(`queue/ig/${f}`, 'utf8')) }));
+mkdirSync('queue/ig/skipped', { recursive: true });
+for (const { f, q } of catchUp(waiting, now)) {
+  writeFileSync(`queue/ig/${f}`, JSON.stringify(q, null, 1) + '\n');
+  if (q.skipped) { renameSync(`queue/ig/${f}`, `queue/ig/skipped/${f}`); console.log(`${f}: dropped, ${q.skipped}`); } else console.log(`${f}: moved to ${q.when}`);
+}
 for (const f of readdirSync('queue/ig').filter((f) => f.endsWith('.json') && f !== 'status.json').sort()) {
   const p = `queue/ig/${f}`, q = JSON.parse(readFileSync(p, 'utf8'));
   if (q.publishedId || Date.parse(q.when) > now) continue;

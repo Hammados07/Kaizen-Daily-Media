@@ -1,0 +1,46 @@
+name: Keep the Instagram sign-in alive
+# The Instagram token lasts 60 days. Every Monday and Thursday this refreshes it. If Instagram refuses, or fewer than
+# 12 days are left, it opens one issue, and GitHub emails the owner. The token itself is never printed.
+on:
+  schedule:
+    - cron: '20 4 * * 1,4'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: { group: instagram-token, cancel-in-progress: false }
+jobs:
+  token:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: r
+        continue-on-error: true
+        run: node scripts/ig-publish.mjs refresh
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const st = JSON.parse(fs.readFileSync('queue/ig/status.json', 'utf8'));
+            const { owner, repo } = context.repo, label = 'instagram-token';
+            const open = (await github.rest.issues.listForRepo({ owner, repo, state: 'open', labels: label })).data;
+            const days = st.token?.daysLeft;
+            const bad = st.failed ? `Instagram refused the token: ${st.failed}` : st.token && !st.token.sameToken ? 'Instagram gave a new token string, so the saved one will expire.' : days < 12 ? `The token has ${days} days left.` : '';
+            if (!bad) { for (const i of open) await github.rest.issues.update({ owner, repo, issue_number: i.number, state: 'closed' }); core.notice(`Token fine, ${days} days left`); return; }
+            const body = [bad, '', 'Until this is fixed, nothing posts to Instagram. YouTube is not affected.', '',
+              '1. Open https://developers.facebook.com/apps and choose the Rimi Lab app.',
+              '2. Instagram, then API setup with Instagram login, then Generate token next to @rimilab. Copy it.',
+              `3. Open https://github.com/${owner}/${repo}/settings/secrets/actions, edit IG_TOKEN, paste, save.`,
+              '4. Actions, Publish to Instagram, Run workflow, mode: publish.', '',
+              'Missed Reels then go out by themselves, one a day at 20:00 IST.'].join('\n');
+            if (open.length) await github.rest.issues.createComment({ owner, repo, issue_number: open[0].number, body: bad });
+            else await github.rest.issues.create({ owner, repo, title: 'Instagram has stopped posting: renew the token', body, labels: [label], assignees: [owner] });
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue/ig/status.json
+          git diff --cached --quiet || { git commit -q -m "Instagram token check"; for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done; }
