@@ -1,0 +1,10 @@
+{
+ "when": "2027-01-01T08:30:00+05:30",
+ "type": "REELS",
+ "media": [
+  "https://raw.githubusercontent.com/Hammados07/Kaizen-Daily-Media/main/2027-01-01/route-guess.mp4"
+ ],
+ "caption": "Find the shortest way, in 40 seconds.\n\nOne search checks 95 squares. Another rushes in and takes 38 steps.\n\nOne extra guess changes the count.\n\nSave this for later.\n\nExplore it free: models.rimilab.com (link in bio)\n\nSources: Rimi Lab Models breadth-first search and A* lesson and lab.\n\n#astar #algorithms #pathfinding #machinelearning #rimilab",
+ "publishedId": "18130121566899725",
+ "publishedAt": "2027-01-01T05:21:40.204Z"
+}
