@@ -9,14 +9,15 @@
  "picture": null,
  "altChecked": 2,
  "alt": {
-  "query": "A Year of Launches",
-  "nasaId": "GSFC_20171208_Archive_e000198",
-  "title": "NASA Launches Eighth Year of Antarctic Ice Change Airborne Survey",
-  "center": "GSFC",
-  "created": "2017-12-08",
-  "description": "At the southern end of the Earth, a NASA plane carrying a team of scientists and a sophisticated instrument suite to study ice is returning to surveying Antarctica. For the past eight years, Operation IceBridge has been on a mission to build a record of how polar ice is evolving in a changing environment.  The information IceBridge has gathered in the Antarctic, which includes data on the thickness and shape of snow and ice, as well as the topography of the land and ocean floor beneath the ocean and the ice, has allowed scientists to determine that the West Antarctic Ice Sheet may be in irreversible decline. Researchers have also used IceBridge data to evaluate climate models of Antarctica and map the bedrock underneath Antarctic ice.  Read more:http://go.nasa.gov/2dxczkd  <b><a href=\"http://www.nasa.gov/audience/formedia/features/MP_Photo_Guidelines.html\" rel=\"nofollow\">NASA image use policy.</a></b>  <b><a href=\"http://www.nasa.gov/centers/goddard/home/index.html\" rel=\"nofollow\">NASA Goddard Space Flight Center</a></b> enables NASA’s mission through four scientific endeavors: Earth Science, Heliophysics, Solar System Exploration, and Astrophysics. Goddard plays a leading role in NASA’s accomplishments by contributing compelling scientific knowledge to advance the Agency’s mission.  <b>Follow us on <a href=\"http://twitter.com/NASAGoddardPix\" rel=\"nofollow\">Twitter</a></b>  <b>Like us on <a href=\"http://www.facebook.com/pages/Greenbelt-MD/NASA-Goddard/395013845897?ref=tsd\" re",
-  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000198",
-  "href": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000198/GSFC_20171208_Archive_e000198~medium.jpg",
-  "picture": "apod/2026-12-31-alt.jpg"
+  "query": "rocket launch night",
+  "nasaId": "s38-s-027",
+  "title": "STS-38 Atlantis, OV-104, lifting off from KSC LC Pad during night launch",
+  "center": "JSC",
+  "created": "1990-11-15",
+  "description": "STS-38 Atlantis, Orbiter Vehicle (OV) 104, lifts off from Kennedy Space Center (KSC) Launch Complex Pad at 6:46:15:0639 pm (Eastern Standard Time (EST)). As OV-104, atop the external tank (ET) and flanked by two solid rocket boosters (SRBs), rises above the mobile launcher platform, exhaust smoke fills the area surrounding the launch pad. SRB and space shuttle main engine (SSME) firings glow against the night darkness and light up the fixed service structure (FSS) and retracted rotating service structure (RSS). STS-38 is a Department of Defense (DOD) devoted mission.",
+  "page": "https://images.nasa.gov/details/s38-s-027",
+  "href": "https://images-assets.nasa.gov/image/s38-s-027/s38-s-027~large.jpg",
+  "picture": "apod/2026-12-31-alt.jpg",
+  "askedFor": "rocket launch night"
  }
 }
