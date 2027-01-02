@@ -1,0 +1,14 @@
+{
+ "when": "2027-01-08T18:00:00+05:30",
+ "file": "2027-01-08/how-it-reads.mp4",
+ "title": "How a chatbot reads, in 40 seconds",
+ "description": "A chatbot never sees letters. It sees pieces. One sentence starts as 118 pieces and becomes 46 after 600 merges.\nFull lesson: https://models.rimilab.com/lessons/tokens\nSources: Rimi Lab Models tokens lesson and lab; Jane Austen, Pride and Prejudice (Project Gutenberg).",
+ "tags": [
+  "tokenization",
+  "chatbot",
+  "LLM",
+  "machine learning",
+  "AI"
+ ],
+ "short": true
+}
