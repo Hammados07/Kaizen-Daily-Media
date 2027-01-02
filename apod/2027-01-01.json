@@ -7,5 +7,17 @@
  "mediaType": "image",
  "page": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
  "picture": null,
- "altChecked": 2
+ "altChecked": 2,
+ "alt": {
+  "query": "Milky Way Magellanic Clouds",
+  "nasaId": "PIA07137",
+  "title": "What Old is New in the Large Magellanic Cloud",
+  "center": "JPL",
+  "created": "2006-09-01",
+  "description": "This vibrant image from NASA's Spitzer Space Telescope shows the Large Magellanic Cloud, a satellite galaxy to our own Milky Way galaxy.  The infrared image, a mosaic of 300,000 individual tiles, offers astronomers a unique chance to study the lifecycle of stars and dust in a single galaxy. Nearly one million objects are revealed for the first time in this Spitzer view, which represents about a 1,000-fold improvement in sensitivity over previous space-based missions. Most of the new objects are dusty stars of various ages populating the Large Magellanic Cloud; the rest are thought to be background galaxies.  The blue color in the picture, seen most prominently in the central bar, represents starlight from older stars. The chaotic, bright regions outside this bar are filled with hot, massive stars buried in thick blankets of dust. The red color around these bright regions is from dust heated by stars, while the red dots scattered throughout the picture are either dusty, old stars or more distant galaxies. The greenish clouds contain cooler interstellar gas and molecular-sized dust grains illuminated by ambient starlight.  Astronomers say this image allows them to quantify the process by which space dust -- the same stuff that makes up planets and even people -- is recycled in a galaxy. The picture shows dust at its three main cosmic hangouts: around the young stars, where it is being consumed (red-tinted, bright clouds); scattered about in the space between stars (greenish clo",
+  "page": "https://images.nasa.gov/details/PIA07137",
+  "href": "https://images-assets.nasa.gov/image/PIA07137/PIA07137~large.jpg",
+  "picture": "apod/2027-01-01-alt.jpg",
+  "askedFor": "Milky Way Magellanic Clouds"
+ }
 }
